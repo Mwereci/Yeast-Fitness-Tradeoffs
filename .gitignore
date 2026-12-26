@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.Rdata
+*.RData
+all_inputs/
+all_results/
+*.docx
+*.pdf
+.env
