@@ -1,0 +1,12 @@
+dataset,lineage,raw_strains,raw_conditions,raw_cells,raw_missing,retained_strains,excluded_strains,pre_constant_cells,pre_constant_imputed,removed_constant_conditions,analysis_conditions,analysis_cells,analysis_imputed,analysis_observed,removed_names
+A,all,1011,43,43473,7187,759,252,32637,628,0,43,32637,628,32009,
+A,dom,582,43,25026,3131,457,125,19651,370,0,43,19651,370,19281,
+A,wild,60,43,2580,281,52,8,2236,28,0,43,2236,28,2208,
+A,unassigned,369,43,15867,3775,250,119,10750,230,0,43,10750,230,10520,
+B,all,971,35,33985,0,971,0,33985,0,0,35,33985,0,33985,
+B,dom,565,35,19775,0,565,0,19775,0,0,35,19775,0,19775,
+B,wild,58,35,2030,0,58,0,2030,0,0,35,2030,0,2030,
+B,unassigned,348,35,12180,0,348,0,12180,0,0,35,12180,0,12180,
+C,all,38,197,7486,308,33,5,6501,70,1,196,6468,70,6398,"Histidine as N-source, same in preculture"
+D,all,52,13,676,0,52,0,676,0,0,13,676,0,676,
+E,all,1005,46,46230,2321,757,248,34822,749,0,46,34822,749,34073,

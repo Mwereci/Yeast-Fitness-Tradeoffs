@@ -1,0 +1,2134 @@
+dataset,lineage,rank,condition,rank2_group,current_group,rank2_group3,current_group3
+A,all,10,Adenine_yield,1,1,2,1
+A,all,10,Alanine_yield,2,2,1,3
+A,all,10,Arabinose_0.5_yield,2,2,3,3
+A,all,10,Arabinose_2_yield,2,2,3,3
+A,all,10,Arabinose_8_yield,2,2,3,3
+A,all,10,Citrulline_yield,2,2,1,3
+A,all,10,Fructose_0.5_yield,2,2,3,3
+A,all,10,Fructose_2_yield,2,2,3,3
+A,all,10,Fructose_32_yield,2,2,3,3
+A,all,10,Fructose_8_yield,2,2,3,3
+A,all,10,Glucose_0.5_yield,2,2,3,3
+A,all,10,Glucose_16_yield,2,2,3,3
+A,all,10,Glucose_1_yield,2,2,3,3
+A,all,10,Glucose_2_yield,2,2,3,3
+A,all,10,Glucose_32_yield,2,2,3,3
+A,all,10,Glucose_50_yield,2,2,3,3
+A,all,10,Glucose_8_yield,2,2,3,3
+A,all,10,Glycerol_0.5_yield,2,2,3,3
+A,all,10,Glycerol_2_yield,2,2,3,3
+A,all,10,Glycine_yield,2,2,1,3
+A,all,10,Isoleucine_yield,2,2,1,3
+A,all,10,Malic_Acid_yield,1,1,2,1
+A,all,10,Maltose_0.5_yield,2,2,3,2
+A,all,10,Maltose_2_yield,2,2,3,2
+A,all,10,Maltose_32_yield,2,2,3,2
+A,all,10,Maltose_8_yield,2,2,3,2
+A,all,10,Mannitol_2_yield,2,2,3,3
+A,all,10,Methionine_yield,1,1,2,1
+A,all,10,NH4_yield,2,2,1,3
+A,all,10,Phenylalanine_yield,2,2,1,3
+A,all,10,Raffinose_2_yield,2,2,3,3
+A,all,10,Raffinose_8_yield,2,2,3,3
+A,all,10,Serine_yield,2,2,1,3
+A,all,10,Sucrose_2_yield,2,2,3,3
+A,all,10,Sucrose_32_yield,2,2,3,3
+A,all,10,Sucrose_8_yield,2,2,3,3
+A,all,10,Threonine_yield,2,2,1,3
+A,all,10,Tryptophan_yield,2,2,1,3
+A,all,10,Valine_yield,2,2,1,3
+A,all,10,Xylose_0.5_yield,2,2,3,3
+A,all,10,Xylose_2_yield,2,2,3,3
+A,all,10,Xylose_8_yield,2,2,3,2
+A,all,10,YPD_yield,2,2,3,3
+A,all,2,Adenine_yield,1,1,2,2
+A,all,2,Alanine_yield,2,2,1,1
+A,all,2,Arabinose_0.5_yield,2,2,3,3
+A,all,2,Arabinose_2_yield,2,2,3,3
+A,all,2,Arabinose_8_yield,2,2,3,3
+A,all,2,Citrulline_yield,2,2,1,1
+A,all,2,Fructose_0.5_yield,2,2,3,3
+A,all,2,Fructose_2_yield,2,2,3,3
+A,all,2,Fructose_32_yield,2,2,3,3
+A,all,2,Fructose_8_yield,2,2,3,3
+A,all,2,Glucose_0.5_yield,2,2,3,3
+A,all,2,Glucose_16_yield,2,2,3,3
+A,all,2,Glucose_1_yield,2,2,3,3
+A,all,2,Glucose_2_yield,2,2,3,3
+A,all,2,Glucose_32_yield,2,2,3,3
+A,all,2,Glucose_50_yield,2,2,3,3
+A,all,2,Glucose_8_yield,2,2,3,3
+A,all,2,Glycerol_0.5_yield,2,2,3,3
+A,all,2,Glycerol_2_yield,2,2,3,3
+A,all,2,Glycine_yield,2,2,1,1
+A,all,2,Isoleucine_yield,2,2,1,1
+A,all,2,Malic_Acid_yield,1,1,2,2
+A,all,2,Maltose_0.5_yield,2,2,3,3
+A,all,2,Maltose_2_yield,2,2,3,3
+A,all,2,Maltose_32_yield,2,2,3,3
+A,all,2,Maltose_8_yield,2,2,3,3
+A,all,2,Mannitol_2_yield,2,2,3,3
+A,all,2,Methionine_yield,1,1,2,2
+A,all,2,NH4_yield,2,2,1,1
+A,all,2,Phenylalanine_yield,2,2,1,1
+A,all,2,Raffinose_2_yield,2,2,3,3
+A,all,2,Raffinose_8_yield,2,2,3,3
+A,all,2,Serine_yield,2,2,1,1
+A,all,2,Sucrose_2_yield,2,2,3,3
+A,all,2,Sucrose_32_yield,2,2,3,3
+A,all,2,Sucrose_8_yield,2,2,3,3
+A,all,2,Threonine_yield,2,2,1,1
+A,all,2,Tryptophan_yield,2,2,1,1
+A,all,2,Valine_yield,2,2,1,1
+A,all,2,Xylose_0.5_yield,2,2,3,3
+A,all,2,Xylose_2_yield,2,2,3,3
+A,all,2,Xylose_8_yield,2,2,3,3
+A,all,2,YPD_yield,2,2,3,3
+A,all,3,Adenine_yield,1,1,2,2
+A,all,3,Alanine_yield,2,2,1,1
+A,all,3,Arabinose_0.5_yield,2,2,3,3
+A,all,3,Arabinose_2_yield,2,2,3,3
+A,all,3,Arabinose_8_yield,2,2,3,3
+A,all,3,Citrulline_yield,2,2,1,1
+A,all,3,Fructose_0.5_yield,2,2,3,3
+A,all,3,Fructose_2_yield,2,2,3,3
+A,all,3,Fructose_32_yield,2,2,3,3
+A,all,3,Fructose_8_yield,2,2,3,3
+A,all,3,Glucose_0.5_yield,2,2,3,3
+A,all,3,Glucose_16_yield,2,2,3,3
+A,all,3,Glucose_1_yield,2,2,3,3
+A,all,3,Glucose_2_yield,2,2,3,3
+A,all,3,Glucose_32_yield,2,2,3,3
+A,all,3,Glucose_50_yield,2,2,3,3
+A,all,3,Glucose_8_yield,2,2,3,3
+A,all,3,Glycerol_0.5_yield,2,2,3,3
+A,all,3,Glycerol_2_yield,2,2,3,3
+A,all,3,Glycine_yield,2,2,1,1
+A,all,3,Isoleucine_yield,2,2,1,1
+A,all,3,Malic_Acid_yield,1,1,2,2
+A,all,3,Maltose_0.5_yield,2,2,3,3
+A,all,3,Maltose_2_yield,2,2,3,3
+A,all,3,Maltose_32_yield,2,2,3,3
+A,all,3,Maltose_8_yield,2,2,3,3
+A,all,3,Mannitol_2_yield,2,2,3,3
+A,all,3,Methionine_yield,1,1,2,2
+A,all,3,NH4_yield,2,2,1,1
+A,all,3,Phenylalanine_yield,2,2,1,1
+A,all,3,Raffinose_2_yield,2,2,3,3
+A,all,3,Raffinose_8_yield,2,2,3,3
+A,all,3,Serine_yield,2,2,1,1
+A,all,3,Sucrose_2_yield,2,2,3,3
+A,all,3,Sucrose_32_yield,2,2,3,3
+A,all,3,Sucrose_8_yield,2,2,3,3
+A,all,3,Threonine_yield,2,2,1,1
+A,all,3,Tryptophan_yield,2,2,1,1
+A,all,3,Valine_yield,2,2,1,1
+A,all,3,Xylose_0.5_yield,2,2,3,3
+A,all,3,Xylose_2_yield,2,2,3,3
+A,all,3,Xylose_8_yield,2,2,3,3
+A,all,3,YPD_yield,2,2,3,3
+A,all,5,Adenine_yield,1,1,2,1
+A,all,5,Alanine_yield,2,2,1,3
+A,all,5,Arabinose_0.5_yield,2,2,3,3
+A,all,5,Arabinose_2_yield,2,2,3,3
+A,all,5,Arabinose_8_yield,2,2,3,3
+A,all,5,Citrulline_yield,2,2,1,3
+A,all,5,Fructose_0.5_yield,2,2,3,3
+A,all,5,Fructose_2_yield,2,2,3,3
+A,all,5,Fructose_32_yield,2,2,3,3
+A,all,5,Fructose_8_yield,2,2,3,3
+A,all,5,Glucose_0.5_yield,2,2,3,3
+A,all,5,Glucose_16_yield,2,2,3,3
+A,all,5,Glucose_1_yield,2,2,3,3
+A,all,5,Glucose_2_yield,2,2,3,3
+A,all,5,Glucose_32_yield,2,2,3,3
+A,all,5,Glucose_50_yield,2,2,3,3
+A,all,5,Glucose_8_yield,2,2,3,3
+A,all,5,Glycerol_0.5_yield,2,2,3,3
+A,all,5,Glycerol_2_yield,2,2,3,3
+A,all,5,Glycine_yield,2,2,1,3
+A,all,5,Isoleucine_yield,2,2,1,3
+A,all,5,Malic_Acid_yield,1,1,2,1
+A,all,5,Maltose_0.5_yield,2,2,3,2
+A,all,5,Maltose_2_yield,2,2,3,2
+A,all,5,Maltose_32_yield,2,2,3,2
+A,all,5,Maltose_8_yield,2,2,3,2
+A,all,5,Mannitol_2_yield,2,2,3,3
+A,all,5,Methionine_yield,1,1,2,1
+A,all,5,NH4_yield,2,2,1,3
+A,all,5,Phenylalanine_yield,2,2,1,3
+A,all,5,Raffinose_2_yield,2,2,3,3
+A,all,5,Raffinose_8_yield,2,2,3,3
+A,all,5,Serine_yield,2,2,1,3
+A,all,5,Sucrose_2_yield,2,2,3,3
+A,all,5,Sucrose_32_yield,2,2,3,3
+A,all,5,Sucrose_8_yield,2,2,3,3
+A,all,5,Threonine_yield,2,2,1,3
+A,all,5,Tryptophan_yield,2,2,1,3
+A,all,5,Valine_yield,2,2,1,3
+A,all,5,Xylose_0.5_yield,2,2,3,3
+A,all,5,Xylose_2_yield,2,2,3,3
+A,all,5,Xylose_8_yield,2,2,3,2
+A,all,5,YPD_yield,2,2,3,3
+A,all,full,Adenine_yield,1,1,2,2
+A,all,full,Alanine_yield,2,2,1,3
+A,all,full,Arabinose_0.5_yield,2,2,3,3
+A,all,full,Arabinose_2_yield,2,2,3,3
+A,all,full,Arabinose_8_yield,2,2,3,3
+A,all,full,Citrulline_yield,2,2,1,3
+A,all,full,Fructose_0.5_yield,2,2,3,3
+A,all,full,Fructose_2_yield,2,2,3,3
+A,all,full,Fructose_32_yield,2,2,3,3
+A,all,full,Fructose_8_yield,2,2,3,3
+A,all,full,Glucose_0.5_yield,2,2,3,3
+A,all,full,Glucose_16_yield,2,2,3,3
+A,all,full,Glucose_1_yield,2,2,3,3
+A,all,full,Glucose_2_yield,2,2,3,3
+A,all,full,Glucose_32_yield,2,2,3,3
+A,all,full,Glucose_50_yield,2,2,3,3
+A,all,full,Glucose_8_yield,2,2,3,3
+A,all,full,Glycerol_0.5_yield,2,2,3,3
+A,all,full,Glycerol_2_yield,2,2,3,3
+A,all,full,Glycine_yield,2,2,1,1
+A,all,full,Isoleucine_yield,2,2,1,3
+A,all,full,Malic_Acid_yield,1,1,2,2
+A,all,full,Maltose_0.5_yield,2,2,3,3
+A,all,full,Maltose_2_yield,2,2,3,3
+A,all,full,Maltose_32_yield,2,2,3,3
+A,all,full,Maltose_8_yield,2,2,3,3
+A,all,full,Mannitol_2_yield,2,2,3,3
+A,all,full,Methionine_yield,1,1,2,2
+A,all,full,NH4_yield,2,2,1,3
+A,all,full,Phenylalanine_yield,2,2,1,3
+A,all,full,Raffinose_2_yield,2,2,3,3
+A,all,full,Raffinose_8_yield,2,2,3,3
+A,all,full,Serine_yield,2,2,1,3
+A,all,full,Sucrose_2_yield,2,2,3,3
+A,all,full,Sucrose_32_yield,2,2,3,3
+A,all,full,Sucrose_8_yield,2,2,3,3
+A,all,full,Threonine_yield,2,2,1,3
+A,all,full,Tryptophan_yield,2,2,1,3
+A,all,full,Valine_yield,2,2,1,3
+A,all,full,Xylose_0.5_yield,2,2,3,3
+A,all,full,Xylose_2_yield,2,2,3,3
+A,all,full,Xylose_8_yield,2,2,3,3
+A,all,full,YPD_yield,2,2,3,3
+A,dom,2,Adenine_yield,2,2,3,3
+A,dom,2,Alanine_yield,2,2,2,2
+A,dom,2,Arabinose_0.5_yield,2,2,3,3
+A,dom,2,Arabinose_2_yield,2,2,3,3
+A,dom,2,Arabinose_8_yield,2,2,3,3
+A,dom,2,Citrulline_yield,2,2,2,2
+A,dom,2,Fructose_0.5_yield,2,2,3,3
+A,dom,2,Fructose_2_yield,2,2,3,3
+A,dom,2,Fructose_32_yield,2,2,3,3
+A,dom,2,Fructose_8_yield,2,2,3,3
+A,dom,2,Glucose_0.5_yield,2,2,3,3
+A,dom,2,Glucose_16_yield,2,2,3,3
+A,dom,2,Glucose_1_yield,2,2,3,3
+A,dom,2,Glucose_2_yield,2,2,3,3
+A,dom,2,Glucose_32_yield,2,2,3,3
+A,dom,2,Glucose_50_yield,2,2,3,3
+A,dom,2,Glucose_8_yield,2,2,3,3
+A,dom,2,Glycerol_0.5_yield,2,2,3,3
+A,dom,2,Glycerol_2_yield,2,2,3,3
+A,dom,2,Glycine_yield,2,2,2,2
+A,dom,2,Isoleucine_yield,2,2,2,2
+A,dom,2,Malic_Acid_yield,1,1,1,1
+A,dom,2,Maltose_0.5_yield,2,2,3,3
+A,dom,2,Maltose_2_yield,2,2,3,3
+A,dom,2,Maltose_32_yield,2,2,3,3
+A,dom,2,Maltose_8_yield,2,2,3,3
+A,dom,2,Mannitol_2_yield,2,2,3,3
+A,dom,2,Methionine_yield,2,2,2,2
+A,dom,2,NH4_yield,2,2,3,3
+A,dom,2,Phenylalanine_yield,2,2,2,2
+A,dom,2,Raffinose_2_yield,2,2,3,3
+A,dom,2,Raffinose_8_yield,2,2,3,3
+A,dom,2,Serine_yield,2,2,2,2
+A,dom,2,Sucrose_2_yield,2,2,3,3
+A,dom,2,Sucrose_32_yield,2,2,3,3
+A,dom,2,Sucrose_8_yield,2,2,3,3
+A,dom,2,Threonine_yield,2,2,2,2
+A,dom,2,Tryptophan_yield,2,2,2,2
+A,dom,2,Valine_yield,2,2,2,2
+A,dom,2,Xylose_0.5_yield,2,2,3,3
+A,dom,2,Xylose_2_yield,2,2,3,3
+A,dom,2,Xylose_8_yield,2,2,3,3
+A,dom,2,YPD_yield,2,2,3,3
+A,dom,full,Adenine_yield,2,1,3,2
+A,dom,full,Alanine_yield,2,2,2,3
+A,dom,full,Arabinose_0.5_yield,2,2,3,3
+A,dom,full,Arabinose_2_yield,2,2,3,3
+A,dom,full,Arabinose_8_yield,2,2,3,3
+A,dom,full,Citrulline_yield,2,2,2,3
+A,dom,full,Fructose_0.5_yield,2,2,3,3
+A,dom,full,Fructose_2_yield,2,2,3,3
+A,dom,full,Fructose_32_yield,2,2,3,3
+A,dom,full,Fructose_8_yield,2,2,3,3
+A,dom,full,Glucose_0.5_yield,2,2,3,3
+A,dom,full,Glucose_16_yield,2,2,3,3
+A,dom,full,Glucose_1_yield,2,2,3,3
+A,dom,full,Glucose_2_yield,2,2,3,3
+A,dom,full,Glucose_32_yield,2,2,3,3
+A,dom,full,Glucose_50_yield,2,2,3,3
+A,dom,full,Glucose_8_yield,2,2,3,3
+A,dom,full,Glycerol_0.5_yield,2,2,3,3
+A,dom,full,Glycerol_2_yield,2,2,3,3
+A,dom,full,Glycine_yield,2,2,2,1
+A,dom,full,Isoleucine_yield,2,2,2,3
+A,dom,full,Malic_Acid_yield,1,1,1,2
+A,dom,full,Maltose_0.5_yield,2,2,3,3
+A,dom,full,Maltose_2_yield,2,2,3,3
+A,dom,full,Maltose_32_yield,2,2,3,3
+A,dom,full,Maltose_8_yield,2,2,3,3
+A,dom,full,Mannitol_2_yield,2,2,3,3
+A,dom,full,Methionine_yield,2,1,2,2
+A,dom,full,NH4_yield,2,2,3,3
+A,dom,full,Phenylalanine_yield,2,2,2,3
+A,dom,full,Raffinose_2_yield,2,2,3,3
+A,dom,full,Raffinose_8_yield,2,2,3,3
+A,dom,full,Serine_yield,2,2,2,3
+A,dom,full,Sucrose_2_yield,2,2,3,3
+A,dom,full,Sucrose_32_yield,2,2,3,3
+A,dom,full,Sucrose_8_yield,2,2,3,3
+A,dom,full,Threonine_yield,2,2,2,3
+A,dom,full,Tryptophan_yield,2,2,2,3
+A,dom,full,Valine_yield,2,2,2,3
+A,dom,full,Xylose_0.5_yield,2,2,3,3
+A,dom,full,Xylose_2_yield,2,2,3,3
+A,dom,full,Xylose_8_yield,2,2,3,1
+A,dom,full,YPD_yield,2,2,3,3
+A,unassigned,2,Adenine_yield,1,1,2,2
+A,unassigned,2,Alanine_yield,2,2,1,1
+A,unassigned,2,Arabinose_0.5_yield,2,2,3,3
+A,unassigned,2,Arabinose_2_yield,2,2,3,3
+A,unassigned,2,Arabinose_8_yield,2,2,3,3
+A,unassigned,2,Citrulline_yield,2,2,1,1
+A,unassigned,2,Fructose_0.5_yield,2,2,3,3
+A,unassigned,2,Fructose_2_yield,2,2,3,3
+A,unassigned,2,Fructose_32_yield,2,2,3,3
+A,unassigned,2,Fructose_8_yield,2,2,3,3
+A,unassigned,2,Glucose_0.5_yield,2,2,3,3
+A,unassigned,2,Glucose_16_yield,2,2,3,3
+A,unassigned,2,Glucose_1_yield,2,2,3,3
+A,unassigned,2,Glucose_2_yield,2,2,3,3
+A,unassigned,2,Glucose_32_yield,2,2,3,3
+A,unassigned,2,Glucose_50_yield,2,2,3,3
+A,unassigned,2,Glucose_8_yield,2,2,3,3
+A,unassigned,2,Glycerol_0.5_yield,2,2,3,3
+A,unassigned,2,Glycerol_2_yield,2,2,3,3
+A,unassigned,2,Glycine_yield,2,2,3,3
+A,unassigned,2,Isoleucine_yield,2,2,1,1
+A,unassigned,2,Malic_Acid_yield,1,1,2,2
+A,unassigned,2,Maltose_0.5_yield,2,2,3,3
+A,unassigned,2,Maltose_2_yield,2,2,3,3
+A,unassigned,2,Maltose_32_yield,2,2,3,3
+A,unassigned,2,Maltose_8_yield,2,2,3,3
+A,unassigned,2,Mannitol_2_yield,2,2,3,3
+A,unassigned,2,Methionine_yield,1,1,2,2
+A,unassigned,2,NH4_yield,2,2,3,3
+A,unassigned,2,Phenylalanine_yield,2,2,1,1
+A,unassigned,2,Raffinose_2_yield,2,2,3,3
+A,unassigned,2,Raffinose_8_yield,2,2,3,3
+A,unassigned,2,Serine_yield,2,2,1,1
+A,unassigned,2,Sucrose_2_yield,2,2,3,3
+A,unassigned,2,Sucrose_32_yield,2,2,3,3
+A,unassigned,2,Sucrose_8_yield,2,2,3,3
+A,unassigned,2,Threonine_yield,2,2,1,1
+A,unassigned,2,Tryptophan_yield,2,2,1,1
+A,unassigned,2,Valine_yield,2,2,1,1
+A,unassigned,2,Xylose_0.5_yield,2,2,3,3
+A,unassigned,2,Xylose_2_yield,2,2,3,3
+A,unassigned,2,Xylose_8_yield,2,2,3,3
+A,unassigned,2,YPD_yield,2,2,3,3
+A,unassigned,full,Adenine_yield,1,1,2,2
+A,unassigned,full,Alanine_yield,2,2,1,3
+A,unassigned,full,Arabinose_0.5_yield,2,2,3,3
+A,unassigned,full,Arabinose_2_yield,2,2,3,3
+A,unassigned,full,Arabinose_8_yield,2,2,3,3
+A,unassigned,full,Citrulline_yield,2,2,1,3
+A,unassigned,full,Fructose_0.5_yield,2,2,3,3
+A,unassigned,full,Fructose_2_yield,2,2,3,3
+A,unassigned,full,Fructose_32_yield,2,2,3,3
+A,unassigned,full,Fructose_8_yield,2,2,3,3
+A,unassigned,full,Glucose_0.5_yield,2,2,3,3
+A,unassigned,full,Glucose_16_yield,2,2,3,3
+A,unassigned,full,Glucose_1_yield,2,2,3,3
+A,unassigned,full,Glucose_2_yield,2,2,3,3
+A,unassigned,full,Glucose_32_yield,2,2,3,3
+A,unassigned,full,Glucose_50_yield,2,2,3,3
+A,unassigned,full,Glucose_8_yield,2,2,3,3
+A,unassigned,full,Glycerol_0.5_yield,2,2,3,3
+A,unassigned,full,Glycerol_2_yield,2,2,3,3
+A,unassigned,full,Glycine_yield,2,2,3,1
+A,unassigned,full,Isoleucine_yield,2,2,1,3
+A,unassigned,full,Malic_Acid_yield,1,1,2,2
+A,unassigned,full,Maltose_0.5_yield,2,2,3,3
+A,unassigned,full,Maltose_2_yield,2,2,3,3
+A,unassigned,full,Maltose_32_yield,2,2,3,3
+A,unassigned,full,Maltose_8_yield,2,2,3,3
+A,unassigned,full,Mannitol_2_yield,2,2,3,3
+A,unassigned,full,Methionine_yield,1,1,2,2
+A,unassigned,full,NH4_yield,2,2,3,3
+A,unassigned,full,Phenylalanine_yield,2,2,1,3
+A,unassigned,full,Raffinose_2_yield,2,2,3,3
+A,unassigned,full,Raffinose_8_yield,2,2,3,3
+A,unassigned,full,Serine_yield,2,2,1,3
+A,unassigned,full,Sucrose_2_yield,2,2,3,3
+A,unassigned,full,Sucrose_32_yield,2,2,3,3
+A,unassigned,full,Sucrose_8_yield,2,2,3,3
+A,unassigned,full,Threonine_yield,2,2,1,3
+A,unassigned,full,Tryptophan_yield,2,2,1,3
+A,unassigned,full,Valine_yield,2,2,1,3
+A,unassigned,full,Xylose_0.5_yield,2,2,3,3
+A,unassigned,full,Xylose_2_yield,2,2,3,3
+A,unassigned,full,Xylose_8_yield,2,2,3,3
+A,unassigned,full,YPD_yield,2,2,3,3
+A,wild,2,Adenine_yield,1,1,2,2
+A,wild,2,Alanine_yield,2,2,3,3
+A,wild,2,Arabinose_0.5_yield,2,2,1,1
+A,wild,2,Arabinose_2_yield,2,2,1,1
+A,wild,2,Arabinose_8_yield,2,2,1,1
+A,wild,2,Citrulline_yield,2,2,3,3
+A,wild,2,Fructose_0.5_yield,2,2,1,1
+A,wild,2,Fructose_2_yield,2,2,3,3
+A,wild,2,Fructose_32_yield,2,2,3,3
+A,wild,2,Fructose_8_yield,2,2,3,3
+A,wild,2,Glucose_0.5_yield,2,2,1,1
+A,wild,2,Glucose_16_yield,2,2,3,3
+A,wild,2,Glucose_1_yield,2,2,3,3
+A,wild,2,Glucose_2_yield,2,2,3,3
+A,wild,2,Glucose_32_yield,2,2,3,3
+A,wild,2,Glucose_50_yield,2,2,3,3
+A,wild,2,Glucose_8_yield,2,2,3,3
+A,wild,2,Glycerol_0.5_yield,2,2,1,1
+A,wild,2,Glycerol_2_yield,2,2,3,3
+A,wild,2,Glycine_yield,2,2,1,1
+A,wild,2,Isoleucine_yield,2,2,3,3
+A,wild,2,Malic_Acid_yield,1,1,2,2
+A,wild,2,Maltose_0.5_yield,2,2,1,1
+A,wild,2,Maltose_2_yield,2,2,3,3
+A,wild,2,Maltose_32_yield,2,2,3,3
+A,wild,2,Maltose_8_yield,2,2,3,3
+A,wild,2,Mannitol_2_yield,2,2,1,1
+A,wild,2,Methionine_yield,1,1,2,2
+A,wild,2,NH4_yield,2,2,3,3
+A,wild,2,Phenylalanine_yield,2,2,3,3
+A,wild,2,Raffinose_2_yield,2,2,3,3
+A,wild,2,Raffinose_8_yield,2,2,3,3
+A,wild,2,Serine_yield,2,2,3,3
+A,wild,2,Sucrose_2_yield,2,2,3,3
+A,wild,2,Sucrose_32_yield,2,2,3,3
+A,wild,2,Sucrose_8_yield,2,2,3,3
+A,wild,2,Threonine_yield,2,2,3,3
+A,wild,2,Tryptophan_yield,2,2,3,3
+A,wild,2,Valine_yield,2,2,3,3
+A,wild,2,Xylose_0.5_yield,2,2,1,1
+A,wild,2,Xylose_2_yield,2,2,3,3
+A,wild,2,Xylose_8_yield,2,2,3,3
+A,wild,2,YPD_yield,2,2,3,3
+A,wild,full,Adenine_yield,1,1,2,1
+A,wild,full,Alanine_yield,2,2,3,3
+A,wild,full,Arabinose_0.5_yield,2,2,1,3
+A,wild,full,Arabinose_2_yield,2,2,1,3
+A,wild,full,Arabinose_8_yield,2,2,1,3
+A,wild,full,Citrulline_yield,2,2,3,3
+A,wild,full,Fructose_0.5_yield,2,2,1,3
+A,wild,full,Fructose_2_yield,2,2,3,3
+A,wild,full,Fructose_32_yield,2,2,3,3
+A,wild,full,Fructose_8_yield,2,2,3,3
+A,wild,full,Glucose_0.5_yield,2,2,1,3
+A,wild,full,Glucose_16_yield,2,2,3,3
+A,wild,full,Glucose_1_yield,2,2,3,3
+A,wild,full,Glucose_2_yield,2,2,3,3
+A,wild,full,Glucose_32_yield,2,2,3,3
+A,wild,full,Glucose_50_yield,2,2,3,3
+A,wild,full,Glucose_8_yield,2,2,3,3
+A,wild,full,Glycerol_0.5_yield,2,2,1,3
+A,wild,full,Glycerol_2_yield,2,2,3,3
+A,wild,full,Glycine_yield,2,2,1,3
+A,wild,full,Isoleucine_yield,2,2,3,3
+A,wild,full,Malic_Acid_yield,1,1,2,1
+A,wild,full,Maltose_0.5_yield,2,2,1,3
+A,wild,full,Maltose_2_yield,2,2,3,2
+A,wild,full,Maltose_32_yield,2,2,3,2
+A,wild,full,Maltose_8_yield,2,2,3,2
+A,wild,full,Mannitol_2_yield,2,2,1,3
+A,wild,full,Methionine_yield,1,1,2,1
+A,wild,full,NH4_yield,2,2,3,3
+A,wild,full,Phenylalanine_yield,2,2,3,3
+A,wild,full,Raffinose_2_yield,2,2,3,2
+A,wild,full,Raffinose_8_yield,2,2,3,2
+A,wild,full,Serine_yield,2,2,3,3
+A,wild,full,Sucrose_2_yield,2,2,3,3
+A,wild,full,Sucrose_32_yield,2,2,3,3
+A,wild,full,Sucrose_8_yield,2,2,3,3
+A,wild,full,Threonine_yield,2,2,3,3
+A,wild,full,Tryptophan_yield,2,2,3,3
+A,wild,full,Valine_yield,2,2,3,3
+A,wild,full,Xylose_0.5_yield,2,2,1,3
+A,wild,full,Xylose_2_yield,2,2,3,3
+A,wild,full,Xylose_8_yield,2,2,3,3
+A,wild,full,YPD_yield,2,2,3,3
+B,all,10,YPACETATE,1,1,2,1
+B,all,10,YPD14,2,2,3,2
+B,all,10,YPD40,2,2,3,2
+B,all,10,YPD42,2,2,3,2
+B,all,10,YPD6AU,2,2,3,3
+B,all,10,YPDANISO10,2,2,3,2
+B,all,10,YPDANISO20,2,2,3,2
+B,all,10,YPDANISO50,2,2,3,2
+B,all,10,YPDBENOMYL200,2,2,3,2
+B,all,10,YPDBENOMYL500,2,2,3,2
+B,all,10,YPDCAFEIN40,2,2,3,2
+B,all,10,YPDCAFEIN50,2,2,3,2
+B,all,10,YPDCHX05,2,2,3,2
+B,all,10,YPDCHX1,2,2,3,2
+B,all,10,YPDCUSO410MM,2,2,1,3
+B,all,10,YPDDMSO,2,2,3,2
+B,all,10,YPDETOH,2,2,3,2
+B,all,10,YPDFLUCONAZOLE,2,2,3,3
+B,all,10,YPDFORMAMIDE4,2,2,3,2
+B,all,10,YPDFORMAMIDE5,2,2,3,2
+B,all,10,YPDHU,2,2,3,2
+B,all,10,YPDKCL2M,2,2,3,2
+B,all,10,YPDLICL250MM,2,2,3,3
+B,all,10,YPDMV,2,2,3,2
+B,all,10,YPDNACL15M,2,2,3,3
+B,all,10,YPDNACL1M,2,2,3,3
+B,all,10,YPDNYSTATIN,2,2,3,2
+B,all,10,YPDSDS,2,2,3,2
+B,all,10,YPDSODIUMMETAARSENITE,2,2,3,3
+B,all,10,YPETHANOL,1,1,2,1
+B,all,10,YPGALACTOSE,1,1,2,1
+B,all,10,YPGLYCEROL,1,1,2,1
+B,all,10,YPRIBOSE,1,1,2,1
+B,all,10,YPSORBITOL,1,1,2,1
+B,all,10,YPXYLOSE,1,1,2,1
+B,all,2,YPACETATE,1,1,2,2
+B,all,2,YPD14,2,2,3,3
+B,all,2,YPD40,2,2,3,3
+B,all,2,YPD42,2,2,3,3
+B,all,2,YPD6AU,2,2,3,3
+B,all,2,YPDANISO10,2,2,3,3
+B,all,2,YPDANISO20,2,2,3,3
+B,all,2,YPDANISO50,2,2,3,3
+B,all,2,YPDBENOMYL200,2,2,3,3
+B,all,2,YPDBENOMYL500,2,2,3,3
+B,all,2,YPDCAFEIN40,2,2,3,3
+B,all,2,YPDCAFEIN50,2,2,3,3
+B,all,2,YPDCHX05,2,2,3,3
+B,all,2,YPDCHX1,2,2,3,3
+B,all,2,YPDCUSO410MM,2,2,1,1
+B,all,2,YPDDMSO,2,2,3,3
+B,all,2,YPDETOH,2,2,3,3
+B,all,2,YPDFLUCONAZOLE,2,2,3,3
+B,all,2,YPDFORMAMIDE4,2,2,3,3
+B,all,2,YPDFORMAMIDE5,2,2,3,3
+B,all,2,YPDHU,2,2,3,3
+B,all,2,YPDKCL2M,2,2,3,3
+B,all,2,YPDLICL250MM,2,2,3,3
+B,all,2,YPDMV,2,2,3,3
+B,all,2,YPDNACL15M,2,2,3,3
+B,all,2,YPDNACL1M,2,2,3,3
+B,all,2,YPDNYSTATIN,2,2,3,3
+B,all,2,YPDSDS,2,2,3,3
+B,all,2,YPDSODIUMMETAARSENITE,2,2,3,3
+B,all,2,YPETHANOL,1,1,2,2
+B,all,2,YPGALACTOSE,1,1,2,2
+B,all,2,YPGLYCEROL,1,1,2,2
+B,all,2,YPRIBOSE,1,1,2,2
+B,all,2,YPSORBITOL,1,1,2,2
+B,all,2,YPXYLOSE,1,1,2,2
+B,all,3,YPACETATE,1,1,2,2
+B,all,3,YPD14,2,2,3,3
+B,all,3,YPD40,2,2,3,3
+B,all,3,YPD42,2,2,3,3
+B,all,3,YPD6AU,2,2,3,1
+B,all,3,YPDANISO10,2,2,3,3
+B,all,3,YPDANISO20,2,2,3,3
+B,all,3,YPDANISO50,2,2,3,3
+B,all,3,YPDBENOMYL200,2,2,3,3
+B,all,3,YPDBENOMYL500,2,2,3,3
+B,all,3,YPDCAFEIN40,2,2,3,3
+B,all,3,YPDCAFEIN50,2,2,3,3
+B,all,3,YPDCHX05,2,2,3,3
+B,all,3,YPDCHX1,2,2,3,3
+B,all,3,YPDCUSO410MM,2,2,1,1
+B,all,3,YPDDMSO,2,2,3,3
+B,all,3,YPDETOH,2,2,3,3
+B,all,3,YPDFLUCONAZOLE,2,2,3,3
+B,all,3,YPDFORMAMIDE4,2,2,3,3
+B,all,3,YPDFORMAMIDE5,2,2,3,3
+B,all,3,YPDHU,2,2,3,3
+B,all,3,YPDKCL2M,2,2,3,3
+B,all,3,YPDLICL250MM,2,2,3,1
+B,all,3,YPDMV,2,2,3,3
+B,all,3,YPDNACL15M,2,2,3,1
+B,all,3,YPDNACL1M,2,2,3,1
+B,all,3,YPDNYSTATIN,2,2,3,3
+B,all,3,YPDSDS,2,2,3,3
+B,all,3,YPDSODIUMMETAARSENITE,2,2,3,3
+B,all,3,YPETHANOL,1,1,2,2
+B,all,3,YPGALACTOSE,1,1,2,2
+B,all,3,YPGLYCEROL,1,1,2,2
+B,all,3,YPRIBOSE,1,1,2,2
+B,all,3,YPSORBITOL,1,1,2,2
+B,all,3,YPXYLOSE,1,1,2,2
+B,all,5,YPACETATE,1,1,2,2
+B,all,5,YPD14,2,2,3,3
+B,all,5,YPD40,2,2,3,3
+B,all,5,YPD42,2,2,3,3
+B,all,5,YPD6AU,2,2,3,3
+B,all,5,YPDANISO10,2,2,3,3
+B,all,5,YPDANISO20,2,2,3,3
+B,all,5,YPDANISO50,2,2,3,3
+B,all,5,YPDBENOMYL200,2,2,3,3
+B,all,5,YPDBENOMYL500,2,2,3,3
+B,all,5,YPDCAFEIN40,2,2,3,3
+B,all,5,YPDCAFEIN50,2,2,3,3
+B,all,5,YPDCHX05,2,2,3,3
+B,all,5,YPDCHX1,2,2,3,3
+B,all,5,YPDCUSO410MM,2,2,1,1
+B,all,5,YPDDMSO,2,2,3,3
+B,all,5,YPDETOH,2,2,3,3
+B,all,5,YPDFLUCONAZOLE,2,2,3,3
+B,all,5,YPDFORMAMIDE4,2,2,3,3
+B,all,5,YPDFORMAMIDE5,2,2,3,3
+B,all,5,YPDHU,2,2,3,3
+B,all,5,YPDKCL2M,2,2,3,3
+B,all,5,YPDLICL250MM,2,2,3,1
+B,all,5,YPDMV,2,2,3,3
+B,all,5,YPDNACL15M,2,2,3,1
+B,all,5,YPDNACL1M,2,2,3,1
+B,all,5,YPDNYSTATIN,2,2,3,3
+B,all,5,YPDSDS,2,2,3,3
+B,all,5,YPDSODIUMMETAARSENITE,2,2,3,3
+B,all,5,YPETHANOL,1,1,2,2
+B,all,5,YPGALACTOSE,1,1,2,2
+B,all,5,YPGLYCEROL,1,1,2,2
+B,all,5,YPRIBOSE,1,1,2,2
+B,all,5,YPSORBITOL,1,1,2,2
+B,all,5,YPXYLOSE,1,1,2,2
+B,all,full,YPACETATE,1,2,2,2
+B,all,full,YPD14,2,2,3,3
+B,all,full,YPD40,2,2,3,3
+B,all,full,YPD42,2,2,3,3
+B,all,full,YPD6AU,2,2,3,3
+B,all,full,YPDANISO10,2,2,3,3
+B,all,full,YPDANISO20,2,2,3,3
+B,all,full,YPDANISO50,2,2,3,3
+B,all,full,YPDBENOMYL200,2,2,3,3
+B,all,full,YPDBENOMYL500,2,2,3,3
+B,all,full,YPDCAFEIN40,2,2,3,3
+B,all,full,YPDCAFEIN50,2,2,3,3
+B,all,full,YPDCHX05,2,2,3,3
+B,all,full,YPDCHX1,2,2,3,3
+B,all,full,YPDCUSO410MM,2,1,1,1
+B,all,full,YPDDMSO,2,2,3,3
+B,all,full,YPDETOH,2,2,3,3
+B,all,full,YPDFLUCONAZOLE,2,2,3,3
+B,all,full,YPDFORMAMIDE4,2,2,3,3
+B,all,full,YPDFORMAMIDE5,2,2,3,3
+B,all,full,YPDHU,2,2,3,3
+B,all,full,YPDKCL2M,2,2,3,3
+B,all,full,YPDLICL250MM,2,2,3,3
+B,all,full,YPDMV,2,2,3,3
+B,all,full,YPDNACL15M,2,2,3,3
+B,all,full,YPDNACL1M,2,2,3,3
+B,all,full,YPDNYSTATIN,2,2,3,3
+B,all,full,YPDSDS,2,2,3,3
+B,all,full,YPDSODIUMMETAARSENITE,2,2,3,3
+B,all,full,YPETHANOL,1,2,2,2
+B,all,full,YPGALACTOSE,1,2,2,2
+B,all,full,YPGLYCEROL,1,2,2,2
+B,all,full,YPRIBOSE,1,2,2,2
+B,all,full,YPSORBITOL,1,2,2,2
+B,all,full,YPXYLOSE,1,2,2,2
+B,dom,2,YPACETATE,2,2,1,1
+B,dom,2,YPD14,1,1,3,3
+B,dom,2,YPD40,1,1,3,3
+B,dom,2,YPD42,1,1,3,3
+B,dom,2,YPD6AU,1,1,3,3
+B,dom,2,YPDANISO10,1,1,3,3
+B,dom,2,YPDANISO20,1,1,3,3
+B,dom,2,YPDANISO50,1,1,3,3
+B,dom,2,YPDBENOMYL200,1,1,3,3
+B,dom,2,YPDBENOMYL500,1,1,3,3
+B,dom,2,YPDCAFEIN40,1,1,3,3
+B,dom,2,YPDCAFEIN50,1,1,3,3
+B,dom,2,YPDCHX05,1,1,3,3
+B,dom,2,YPDCHX1,1,1,3,3
+B,dom,2,YPDCUSO410MM,1,1,3,3
+B,dom,2,YPDDMSO,1,1,3,3
+B,dom,2,YPDETOH,1,1,3,3
+B,dom,2,YPDFLUCONAZOLE,1,1,3,3
+B,dom,2,YPDFORMAMIDE4,1,1,3,3
+B,dom,2,YPDFORMAMIDE5,1,1,3,3
+B,dom,2,YPDHU,1,1,3,3
+B,dom,2,YPDKCL2M,1,1,3,3
+B,dom,2,YPDLICL250MM,1,1,3,3
+B,dom,2,YPDMV,1,1,3,3
+B,dom,2,YPDNACL15M,1,1,3,3
+B,dom,2,YPDNACL1M,1,1,3,3
+B,dom,2,YPDNYSTATIN,1,1,3,3
+B,dom,2,YPDSDS,1,1,3,3
+B,dom,2,YPDSODIUMMETAARSENITE,1,1,3,3
+B,dom,2,YPETHANOL,2,2,2,2
+B,dom,2,YPGALACTOSE,2,2,2,2
+B,dom,2,YPGLYCEROL,2,2,2,2
+B,dom,2,YPRIBOSE,2,2,2,2
+B,dom,2,YPSORBITOL,2,2,2,2
+B,dom,2,YPXYLOSE,2,2,2,2
+B,dom,full,YPACETATE,2,1,1,2
+B,dom,full,YPD14,1,2,3,3
+B,dom,full,YPD40,1,2,3,3
+B,dom,full,YPD42,1,2,3,3
+B,dom,full,YPD6AU,1,2,3,3
+B,dom,full,YPDANISO10,1,2,3,3
+B,dom,full,YPDANISO20,1,2,3,3
+B,dom,full,YPDANISO50,1,2,3,3
+B,dom,full,YPDBENOMYL200,1,2,3,3
+B,dom,full,YPDBENOMYL500,1,2,3,3
+B,dom,full,YPDCAFEIN40,1,2,3,3
+B,dom,full,YPDCAFEIN50,1,2,3,3
+B,dom,full,YPDCHX05,1,2,3,3
+B,dom,full,YPDCHX1,1,2,3,3
+B,dom,full,YPDCUSO410MM,1,2,3,1
+B,dom,full,YPDDMSO,1,2,3,3
+B,dom,full,YPDETOH,1,2,3,3
+B,dom,full,YPDFLUCONAZOLE,1,2,3,3
+B,dom,full,YPDFORMAMIDE4,1,2,3,3
+B,dom,full,YPDFORMAMIDE5,1,2,3,3
+B,dom,full,YPDHU,1,2,3,3
+B,dom,full,YPDKCL2M,1,2,3,3
+B,dom,full,YPDLICL250MM,1,2,3,3
+B,dom,full,YPDMV,1,2,3,3
+B,dom,full,YPDNACL15M,1,2,3,3
+B,dom,full,YPDNACL1M,1,2,3,3
+B,dom,full,YPDNYSTATIN,1,2,3,3
+B,dom,full,YPDSDS,1,2,3,3
+B,dom,full,YPDSODIUMMETAARSENITE,1,2,3,3
+B,dom,full,YPETHANOL,2,1,2,2
+B,dom,full,YPGALACTOSE,2,1,2,2
+B,dom,full,YPGLYCEROL,2,1,2,2
+B,dom,full,YPRIBOSE,2,1,2,2
+B,dom,full,YPSORBITOL,2,1,2,2
+B,dom,full,YPXYLOSE,2,1,2,2
+B,unassigned,2,YPACETATE,1,1,2,2
+B,unassigned,2,YPD14,2,2,3,3
+B,unassigned,2,YPD40,2,2,3,3
+B,unassigned,2,YPD42,2,2,1,1
+B,unassigned,2,YPD6AU,2,2,3,3
+B,unassigned,2,YPDANISO10,2,2,3,3
+B,unassigned,2,YPDANISO20,2,2,3,3
+B,unassigned,2,YPDANISO50,2,2,3,3
+B,unassigned,2,YPDBENOMYL200,2,2,3,3
+B,unassigned,2,YPDBENOMYL500,2,2,3,3
+B,unassigned,2,YPDCAFEIN40,2,2,1,1
+B,unassigned,2,YPDCAFEIN50,2,2,1,1
+B,unassigned,2,YPDCHX05,2,2,3,3
+B,unassigned,2,YPDCHX1,2,2,3,3
+B,unassigned,2,YPDCUSO410MM,2,2,3,3
+B,unassigned,2,YPDDMSO,2,2,1,1
+B,unassigned,2,YPDETOH,2,2,1,1
+B,unassigned,2,YPDFLUCONAZOLE,2,2,3,3
+B,unassigned,2,YPDFORMAMIDE4,2,2,3,3
+B,unassigned,2,YPDFORMAMIDE5,2,2,3,3
+B,unassigned,2,YPDHU,2,2,3,3
+B,unassigned,2,YPDKCL2M,2,2,1,1
+B,unassigned,2,YPDLICL250MM,2,2,3,3
+B,unassigned,2,YPDMV,2,2,3,3
+B,unassigned,2,YPDNACL15M,2,2,1,1
+B,unassigned,2,YPDNACL1M,2,2,1,1
+B,unassigned,2,YPDNYSTATIN,2,2,3,3
+B,unassigned,2,YPDSDS,2,2,1,1
+B,unassigned,2,YPDSODIUMMETAARSENITE,2,2,3,3
+B,unassigned,2,YPETHANOL,1,1,2,2
+B,unassigned,2,YPGALACTOSE,1,1,2,2
+B,unassigned,2,YPGLYCEROL,1,1,2,2
+B,unassigned,2,YPRIBOSE,1,1,2,2
+B,unassigned,2,YPSORBITOL,1,1,2,2
+B,unassigned,2,YPXYLOSE,1,1,2,2
+B,unassigned,full,YPACETATE,1,2,2,2
+B,unassigned,full,YPD14,2,2,3,3
+B,unassigned,full,YPD40,2,2,3,3
+B,unassigned,full,YPD42,2,2,1,3
+B,unassigned,full,YPD6AU,2,2,3,3
+B,unassigned,full,YPDANISO10,2,2,3,3
+B,unassigned,full,YPDANISO20,2,2,3,3
+B,unassigned,full,YPDANISO50,2,2,3,3
+B,unassigned,full,YPDBENOMYL200,2,2,3,3
+B,unassigned,full,YPDBENOMYL500,2,2,3,3
+B,unassigned,full,YPDCAFEIN40,2,2,1,3
+B,unassigned,full,YPDCAFEIN50,2,2,1,3
+B,unassigned,full,YPDCHX05,2,2,3,3
+B,unassigned,full,YPDCHX1,2,2,3,3
+B,unassigned,full,YPDCUSO410MM,2,1,3,1
+B,unassigned,full,YPDDMSO,2,2,1,3
+B,unassigned,full,YPDETOH,2,2,1,3
+B,unassigned,full,YPDFLUCONAZOLE,2,2,3,3
+B,unassigned,full,YPDFORMAMIDE4,2,2,3,3
+B,unassigned,full,YPDFORMAMIDE5,2,2,3,3
+B,unassigned,full,YPDHU,2,2,3,3
+B,unassigned,full,YPDKCL2M,2,2,1,3
+B,unassigned,full,YPDLICL250MM,2,2,3,3
+B,unassigned,full,YPDMV,2,2,3,3
+B,unassigned,full,YPDNACL15M,2,2,1,3
+B,unassigned,full,YPDNACL1M,2,2,1,3
+B,unassigned,full,YPDNYSTATIN,2,2,3,3
+B,unassigned,full,YPDSDS,2,2,1,3
+B,unassigned,full,YPDSODIUMMETAARSENITE,2,2,3,3
+B,unassigned,full,YPETHANOL,1,2,2,2
+B,unassigned,full,YPGALACTOSE,1,2,2,2
+B,unassigned,full,YPGLYCEROL,1,2,2,2
+B,unassigned,full,YPRIBOSE,1,2,2,2
+B,unassigned,full,YPSORBITOL,1,2,2,2
+B,unassigned,full,YPXYLOSE,1,2,2,2
+B,wild,2,YPACETATE,2,2,2,2
+B,wild,2,YPD14,2,2,2,2
+B,wild,2,YPD40,2,2,2,2
+B,wild,2,YPD42,2,2,2,2
+B,wild,2,YPD6AU,2,2,2,2
+B,wild,2,YPDANISO10,1,1,3,3
+B,wild,2,YPDANISO20,2,2,2,2
+B,wild,2,YPDANISO50,2,2,2,2
+B,wild,2,YPDBENOMYL200,2,2,2,2
+B,wild,2,YPDBENOMYL500,2,2,2,2
+B,wild,2,YPDCAFEIN40,2,2,1,1
+B,wild,2,YPDCAFEIN50,2,2,1,1
+B,wild,2,YPDCHX05,2,2,2,2
+B,wild,2,YPDCHX1,2,2,2,2
+B,wild,2,YPDCUSO410MM,2,2,1,1
+B,wild,2,YPDDMSO,2,2,2,2
+B,wild,2,YPDETOH,2,2,2,2
+B,wild,2,YPDFLUCONAZOLE,2,2,2,2
+B,wild,2,YPDFORMAMIDE4,1,1,3,3
+B,wild,2,YPDFORMAMIDE5,2,2,2,2
+B,wild,2,YPDHU,2,2,2,2
+B,wild,2,YPDKCL2M,2,2,1,1
+B,wild,2,YPDLICL250MM,2,2,1,1
+B,wild,2,YPDMV,2,2,1,1
+B,wild,2,YPDNACL15M,2,2,1,1
+B,wild,2,YPDNACL1M,2,2,1,1
+B,wild,2,YPDNYSTATIN,2,2,1,1
+B,wild,2,YPDSDS,2,2,1,1
+B,wild,2,YPDSODIUMMETAARSENITE,2,2,2,2
+B,wild,2,YPETHANOL,1,1,3,3
+B,wild,2,YPGALACTOSE,2,2,2,2
+B,wild,2,YPGLYCEROL,1,1,3,3
+B,wild,2,YPRIBOSE,1,1,3,3
+B,wild,2,YPSORBITOL,1,1,3,3
+B,wild,2,YPXYLOSE,1,1,3,3
+B,wild,full,YPACETATE,2,2,2,3
+B,wild,full,YPD14,2,2,2,3
+B,wild,full,YPD40,2,2,2,2
+B,wild,full,YPD42,2,2,2,2
+B,wild,full,YPD6AU,2,2,2,3
+B,wild,full,YPDANISO10,1,2,3,2
+B,wild,full,YPDANISO20,2,2,2,2
+B,wild,full,YPDANISO50,2,2,2,2
+B,wild,full,YPDBENOMYL200,2,1,2,1
+B,wild,full,YPDBENOMYL500,2,1,2,1
+B,wild,full,YPDCAFEIN40,2,2,1,3
+B,wild,full,YPDCAFEIN50,2,2,1,3
+B,wild,full,YPDCHX05,2,2,2,2
+B,wild,full,YPDCHX1,2,2,2,2
+B,wild,full,YPDCUSO410MM,2,2,1,3
+B,wild,full,YPDDMSO,2,2,2,2
+B,wild,full,YPDETOH,2,1,2,1
+B,wild,full,YPDFLUCONAZOLE,2,2,2,3
+B,wild,full,YPDFORMAMIDE4,1,2,3,2
+B,wild,full,YPDFORMAMIDE5,2,2,2,2
+B,wild,full,YPDHU,2,2,2,2
+B,wild,full,YPDKCL2M,2,2,1,3
+B,wild,full,YPDLICL250MM,2,2,1,3
+B,wild,full,YPDMV,2,2,1,3
+B,wild,full,YPDNACL15M,2,2,1,3
+B,wild,full,YPDNACL1M,2,2,1,3
+B,wild,full,YPDNYSTATIN,2,2,1,3
+B,wild,full,YPDSDS,2,2,1,3
+B,wild,full,YPDSODIUMMETAARSENITE,2,2,2,3
+B,wild,full,YPETHANOL,1,1,3,1
+B,wild,full,YPGALACTOSE,2,2,2,2
+B,wild,full,YPGLYCEROL,1,1,3,1
+B,wild,full,YPRIBOSE,1,1,3,1
+B,wild,full,YPSORBITOL,1,1,3,1
+B,wild,full,YPXYLOSE,1,1,3,1
+C,all,10,"1,10 Phenanthroline 2µM",2,2,2,2
+C,all,10,"1,10 phenantroline 4µM",2,2,2,2
+C,all,10,"1,2,4-Aminotriazole 300mM",2,2,2,2
+C,all,10,"1,2,4-Aminotriazole 450 mM",2,2,1,2
+C,all,10,6-azauracil 200µg/mL,2,2,2,2
+C,all,10,6-azauracil 300µg/mL,2,2,2,2
+C,all,10,6-azauracil 500µg/mL,2,2,2,2
+C,all,10,"Adenine as N-source, same in preculture",2,2,2,2
+C,all,10,"Alanine as N-source, same in preculture",2,2,1,3
+C,all,10,Anisomycin 0.5µg/mL,2,2,2,2
+C,all,10,Anisomycin 1µg/mL,2,2,2,2
+C,all,10,Arabinose 2%,2,2,2,2
+C,all,10,"Arginine as N-source, same in preculture",2,2,1,3
+C,all,10,"Asparagine as N-source, same in preculture",2,2,1,3
+C,all,10,"Aspartic acid as N-source, same in preculture",2,2,1,3
+C,all,10,"Biotin depletion, no stress preculture",2,2,2,2
+C,all,10,"Biotin depletion, same in preculture",1,1,3,1
+C,all,10,"Boron depletion, same in preculture",2,2,2,2
+C,all,10,Caffeine 1.5mg/mL,2,2,2,2
+C,all,10,Caffeine 2.25mg/mL,2,2,2,2
+C,all,10,"Calcium depletion, same in preculture",2,2,2,2
+C,all,10,"Calcium depletion, same in preculture (original run)",2,2,2,2
+C,all,10,Canavanine 100µg/mL,2,2,2,2
+C,all,10,Canavanine 2µg/mL,2,2,2,2
+C,all,10,Canavanine 3µg/mL,2,2,2,2
+C,all,10,CdCl2 100µM,2,2,1,2
+C,all,10,CdCl2 150µM,2,2,1,2
+C,all,10,Cisplatin 100µg/mL,2,2,2,2
+C,all,10,Cisplatin 150µg/mL,2,2,2,2
+C,all,10,Citric acid 46mg/mL,2,2,2,2
+C,all,10,Citric acid 55mg/mL,2,2,1,3
+C,all,10,Citric acid 62.5mg/mL,2,2,1,3
+C,all,10,"Citrulline as N-source, same in preculture",2,2,1,3
+C,all,10,Clotrimazole 1.5µM,2,2,2,2
+C,all,10,Clotrimazole 3µM,2,2,2,2
+C,all,10,CoCl2 0.015mM,2,2,1,2
+C,all,10,CoCl2 0.01mM,2,2,1,2
+C,all,10,Cold 16°C,2,2,2,2
+C,all,10,Cold 19°C,2,2,2,2
+C,all,10,Cold 24°C,2,2,2,2
+C,all,10,"Copper depletion, no stress preculture",2,2,2,2
+C,all,10,CuCl2 0.375mM,2,2,2,2
+C,all,10,CuCl2 0.75mM,2,2,2,2
+C,all,10,Cykloheximide 0.05µg/mL,2,2,2,2
+C,all,10,Cykloheximide 0.1µg/mL,2,2,2,2
+C,all,10,"Cytidine as N-source, same in preculture",1,2,3,3
+C,all,10,"Cytosine as N-source, same in preculture",2,2,1,3
+C,all,10,DHA 100mM,2,2,1,2
+C,all,10,DHA 200mM,2,2,2,2
+C,all,10,DMSO 0.25%,2,2,2,2
+C,all,10,DMSO 2%,2,2,2,2
+C,all,10,DMSO 4%,2,2,2,2
+C,all,10,DMSO 8%,2,2,2,2
+C,all,10,DTT 1.6mM,2,2,1,2
+C,all,10,DTT 1.8mM,2,2,2,2
+C,all,10,Ethanol 13%,2,2,2,2
+C,all,10,Ethanol 16%,2,2,2,2
+C,all,10,Ethanol 5%,2,2,1,2
+C,all,10,Ethanol 7%,2,2,1,3
+C,all,10,Ethanol growth 2%,2,2,2,2
+C,all,10,Formaldehyde 0.4mM,2,2,2,2
+C,all,10,Formaldehyde 1mM,2,2,2,2
+C,all,10,Formaldehyde 2mM,2,2,2,2
+C,all,10,Fructose 2%,2,2,2,2
+C,all,10,"GABA as N-source, same in preculture",2,2,1,3
+C,all,10,Galactose 2%,2,2,1,2
+C,all,10,Geneticin 2mM,2,2,2,2
+C,all,10,Geneticin 3mM,2,2,2,2
+C,all,10,Geneticin 4mM,2,2,2,2
+C,all,10,Glucose 0.5%,2,2,2,2
+C,all,10,Glucose 1%,2,2,2,2
+C,all,10,Glucose 16%,2,2,1,2
+C,all,10,Glucose 2%,2,2,2,2
+C,all,10,Glucose 32%,2,2,2,2
+C,all,10,Glucose 4%,2,2,1,2
+C,all,10,Glucose 8%,2,2,1,2
+C,all,10,"Glutathione as N-source, same in preculture",1,1,3,1
+C,all,10,Glycerol 2%,2,2,2,2
+C,all,10,"Glycine as N-source, no stress preculture",2,2,1,3
+C,all,10,"Glycine as N-source, same in preculture",1,2,3,3
+C,all,10,"Guanidine as N-source, same in preculture",2,2,2,2
+C,all,10,Heat 37°C,2,2,2,2
+C,all,10,Heat 40°C,2,2,2,2
+C,all,10,Heat 41°C,2,2,2,2
+C,all,10,Heat 42°C,2,2,2,2
+C,all,10,Heat 43°C,2,2,2,2
+C,all,10,Hog1 inhibitor TA47:2 2µM,2,2,2,2
+C,all,10,Hog1 inhibitor TA47:2 8uM,2,2,2,2
+C,all,10,Hydroxyurea 10mg/mL,2,2,2,2
+C,all,10,Hydroxyurea 15mg/mL,2,2,2,2
+C,all,10,Hygromycin 0.6mg/mL,2,2,1,2
+C,all,10,Hygromycin B 1.25mg/ml,2,2,1,2
+C,all,10,"Inositol depletion, no stress preculture",2,2,1,2
+C,all,10,"Inositol depletion, same in preculture",2,2,2,2
+C,all,10,"Iron depletion, same in preculture",2,2,2,2
+C,all,10,"Isoleucine as N-source, same in preculture",2,2,1,3
+C,all,10,KCl 1.45M,2,2,2,2
+C,all,10,KCl 2M,2,2,2,2
+C,all,10,"Lacking adenine, no stress preculture",2,2,2,2
+C,all,10,"Lacking all aminoacids, same in preculture",2,2,1,2
+C,all,10,"Lacking molybden, same in preculture",2,2,2,2
+C,all,10,Lactose 2%,2,2,2,2
+C,all,10,"Leucine as N-source, same in preculture",2,2,1,3
+C,all,10,"Leucine depletion, no stress preculture",2,2,2,2
+C,all,10,LiCl 150mM,2,2,2,2
+C,all,10,LiCl 225mM,2,2,2,2
+C,all,10,"Low ammonium sulphate, same in preculture",2,2,1,3
+C,all,10,"Lysine depletion, no stress preculture",2,2,2,2
+C,all,10,MMS 0.005%,2,2,2,2
+C,all,10,MMS 0.01%,2,2,2,2
+C,all,10,"Magnesium depletion, no stress preculture",2,2,2,2
+C,all,10,"Magnesium depletion, same in preculture",2,2,1,2
+C,all,10,Malic acid 52mg/ml,2,2,2,2
+C,all,10,Malic acid 62.5mg/ml,2,2,2,2
+C,all,10,Maltose 2%,2,2,2,2
+C,all,10,Maltose 8%,2,2,2,2
+C,all,10,"Manganese depletion, same in preculture",2,2,1,2
+C,all,10,Mannitol 2%,1,2,3,2
+C,all,10,Mannose 2%,2,2,2,2
+C,all,10,Melezitose 2%,2,2,2,2
+C,all,10,Melibiose 2%,2,2,1,2
+C,all,10,Mercaptoethanol 15mM,2,2,2,2
+C,all,10,Mercaptoethanol 30mM,2,2,1,2
+C,all,10,Methanol 10%,2,2,2,2
+C,all,10,Methanol 2%,2,2,2,2
+C,all,10,Methanol 5%,2,2,2,2
+C,all,10,Methanol 7.5%,2,2,2,2
+C,all,10,"Methionine as N-source, same in preculture",2,2,1,3
+C,all,10,"Methionine depletion, no stress preculture",2,2,2,2
+C,all,10,Methylglyoxal 2mM,2,2,2,2
+C,all,10,Methylglyoxal 4mM,2,2,1,2
+C,all,10,NaCl 0.85M,2,2,2,2
+C,all,10,NaCl 1.25M,2,2,2,2
+C,all,10,NiCl2 0.375mM,2,2,2,2
+C,all,10,NiCl2 0.75mM,2,2,2,2
+C,all,10,Nicotinamide depletion,2,2,2,2
+C,all,10,"Nicotinamide depletion, no stress preculture",2,2,2,2
+C,all,10,Noursethricine 100µg/mL,2,2,2,2
+C,all,10,Noursethricine 10µg/mL,2,2,1,2
+C,all,10,Noursethricine 5µg/ml,2,2,1,2
+C,all,10,"Ornithine as N-source, same in preculture",2,2,1,3
+C,all,10,Oxalic acid 12.5mg/ml,2,2,1,2
+C,all,10,Oxalic acid 8mg/ml,2,2,1,2
+C,all,10,"PABA depletion, no stress preculture",2,2,2,2
+C,all,10,"PABA depletion, same in preculture",2,2,1,2
+C,all,10,"Pantothenate depletion, no stress preculture",2,2,1,2
+C,all,10,"Pantothenate depletion, same in preculture",2,2,2,2
+C,all,10,Paramomycin 10mg/mL,2,2,1,2
+C,all,10,Paramomycin 15mg/mL,2,2,1,2
+C,all,10,Paraquat 250µg/mL,2,2,2,2
+C,all,10,Paraquat 400µg/mL,2,2,2,2
+C,all,10,"Phenylalanine as N-source, same in preculture",2,2,1,3
+C,all,10,"Phosphate depletion, no stress preculture",2,2,2,2
+C,all,10,"Phosphate depletion, same in preculture",2,2,1,3
+C,all,10,"Proline as N-source, same preculture",2,2,1,3
+C,all,10,"Pyridoxin depletion, same in preculture",2,2,2,2
+C,all,10,Raffinose 2%,2,2,1,2
+C,all,10,Rapamycin 0.5µg/mL,2,2,1,2
+C,all,10,Rapamycin 1µg/mL,2,2,1,2
+C,all,10,"Riboflavin depletion, same in preculture",2,2,1,2
+C,all,10,Selenomethionine 0.03mM,2,2,2,2
+C,all,10,Selenomethionine 0.06mM,2,2,1,2
+C,all,10,"Serine as N-source, same in preculture",2,2,1,2
+C,all,10,Sodium arsenite oxide 3.5mM,2,2,2,2
+C,all,10,Sodium arsenite oxide 5mM,2,2,2,2
+C,all,10,Sorbitol 2%,2,2,2,2
+C,all,10,Starch 1%,2,2,2,2
+C,all,10,Staurosporine 10ug/mL,2,2,2,2
+C,all,10,Staurosporine 1ug/mL,2,2,2,2
+C,all,10,Sucrose 2%,2,2,1,2
+C,all,10,Synthetic wine must 2%,2,2,2,2
+C,all,10,Tartaric acid 45mg/mL,2,2,2,2
+C,all,10,Tartaric acid 60mg/mL,2,2,2,2
+C,all,10,Thiabendazole 25µg/ml,2,2,2,2
+C,all,10,Thiabendazole 50µg/ml,2,2,2,2
+C,all,10,"Thiamine depletion, no stress preculture",2,2,2,2
+C,all,10,"Thiamine depletion, same in preculture",2,2,2,2
+C,all,10,"Threonine as N-source, same in preculture",2,2,1,3
+C,all,10,Trehalose 2%,2,2,2,2
+C,all,10,Trifluoperazine 100µM,1,2,3,2
+C,all,10,Trifluoperazine 50µM,2,2,2,2
+C,all,10,"Tryptophane as N-source, same in preculture",2,2,1,3
+C,all,10,"Tryptophane depletion, no stress preculture",2,2,2,2
+C,all,10,Tunicamycin 1.5µg/mL,2,2,1,2
+C,all,10,Tunicamycin 1µg/mL,2,2,1,3
+C,all,10,"Tyrosine as N-source, same in preculture",2,2,1,3
+C,all,10,"Uracil depletion, no stress preculture",2,2,2,2
+C,all,10,"Urea as N-source, same in preculture",2,2,1,2
+C,all,10,"Valine as N-source, same in preculture",2,2,1,3
+C,all,10,Xylitol 2%,2,2,2,2
+C,all,10,YPD,2,2,1,3
+C,all,10,"Zinc depletion, same in preculture",2,2,1,2
+C,all,10,pH 2,2,2,1,2
+C,all,10,pH 3.5,2,2,2,2
+C,all,10,pH 7,2,2,2,2
+C,all,10,"sodium depletion, same in preculture",2,2,2,2
+C,all,2,"1,10 Phenanthroline 2µM",2,2,2,2
+C,all,2,"1,10 phenantroline 4µM",2,2,2,2
+C,all,2,"1,2,4-Aminotriazole 300mM",2,2,2,2
+C,all,2,"1,2,4-Aminotriazole 450 mM",2,2,1,1
+C,all,2,6-azauracil 200µg/mL,2,2,2,2
+C,all,2,6-azauracil 300µg/mL,2,2,2,2
+C,all,2,6-azauracil 500µg/mL,2,2,2,2
+C,all,2,"Adenine as N-source, same in preculture",2,2,2,2
+C,all,2,"Alanine as N-source, same in preculture",2,2,1,1
+C,all,2,Anisomycin 0.5µg/mL,2,2,2,2
+C,all,2,Anisomycin 1µg/mL,2,2,2,2
+C,all,2,Arabinose 2%,2,2,2,2
+C,all,2,"Arginine as N-source, same in preculture",2,2,1,1
+C,all,2,"Asparagine as N-source, same in preculture",2,2,1,1
+C,all,2,"Aspartic acid as N-source, same in preculture",2,2,1,1
+C,all,2,"Biotin depletion, no stress preculture",2,2,2,2
+C,all,2,"Biotin depletion, same in preculture",1,1,3,3
+C,all,2,"Boron depletion, same in preculture",2,2,2,2
+C,all,2,Caffeine 1.5mg/mL,2,2,2,2
+C,all,2,Caffeine 2.25mg/mL,2,2,2,2
+C,all,2,"Calcium depletion, same in preculture",2,2,2,2
+C,all,2,"Calcium depletion, same in preculture (original run)",2,2,2,2
+C,all,2,Canavanine 100µg/mL,2,2,2,2
+C,all,2,Canavanine 2µg/mL,2,2,2,2
+C,all,2,Canavanine 3µg/mL,2,2,2,2
+C,all,2,CdCl2 100µM,2,2,1,1
+C,all,2,CdCl2 150µM,2,2,1,1
+C,all,2,Cisplatin 100µg/mL,2,2,2,2
+C,all,2,Cisplatin 150µg/mL,2,2,2,2
+C,all,2,Citric acid 46mg/mL,2,2,2,2
+C,all,2,Citric acid 55mg/mL,2,2,1,1
+C,all,2,Citric acid 62.5mg/mL,2,2,1,1
+C,all,2,"Citrulline as N-source, same in preculture",2,2,1,1
+C,all,2,Clotrimazole 1.5µM,2,2,2,2
+C,all,2,Clotrimazole 3µM,2,2,2,2
+C,all,2,CoCl2 0.015mM,2,2,1,1
+C,all,2,CoCl2 0.01mM,2,2,1,1
+C,all,2,Cold 16°C,2,2,2,2
+C,all,2,Cold 19°C,2,2,2,2
+C,all,2,Cold 24°C,2,2,2,2
+C,all,2,"Copper depletion, no stress preculture",2,2,2,2
+C,all,2,CuCl2 0.375mM,2,2,2,2
+C,all,2,CuCl2 0.75mM,2,2,2,2
+C,all,2,Cykloheximide 0.05µg/mL,2,2,2,2
+C,all,2,Cykloheximide 0.1µg/mL,2,2,2,2
+C,all,2,"Cytidine as N-source, same in preculture",1,1,3,3
+C,all,2,"Cytosine as N-source, same in preculture",2,2,1,1
+C,all,2,DHA 100mM,2,2,1,1
+C,all,2,DHA 200mM,2,2,2,2
+C,all,2,DMSO 0.25%,2,2,2,2
+C,all,2,DMSO 2%,2,2,2,2
+C,all,2,DMSO 4%,2,2,2,2
+C,all,2,DMSO 8%,2,2,2,2
+C,all,2,DTT 1.6mM,2,2,1,1
+C,all,2,DTT 1.8mM,2,2,2,2
+C,all,2,Ethanol 13%,2,2,2,2
+C,all,2,Ethanol 16%,2,2,2,2
+C,all,2,Ethanol 5%,2,2,1,1
+C,all,2,Ethanol 7%,2,2,1,1
+C,all,2,Ethanol growth 2%,2,2,2,2
+C,all,2,Formaldehyde 0.4mM,2,2,2,2
+C,all,2,Formaldehyde 1mM,2,2,2,2
+C,all,2,Formaldehyde 2mM,2,2,2,2
+C,all,2,Fructose 2%,2,2,2,2
+C,all,2,"GABA as N-source, same in preculture",2,2,1,1
+C,all,2,Galactose 2%,2,2,1,1
+C,all,2,Geneticin 2mM,2,2,2,2
+C,all,2,Geneticin 3mM,2,2,2,2
+C,all,2,Geneticin 4mM,2,2,2,2
+C,all,2,Glucose 0.5%,2,2,2,2
+C,all,2,Glucose 1%,2,2,2,2
+C,all,2,Glucose 16%,2,2,1,1
+C,all,2,Glucose 2%,2,2,2,2
+C,all,2,Glucose 32%,2,2,2,2
+C,all,2,Glucose 4%,2,2,1,1
+C,all,2,Glucose 8%,2,2,1,1
+C,all,2,"Glutathione as N-source, same in preculture",1,1,3,3
+C,all,2,Glycerol 2%,2,2,2,2
+C,all,2,"Glycine as N-source, no stress preculture",2,2,1,1
+C,all,2,"Glycine as N-source, same in preculture",1,1,3,3
+C,all,2,"Guanidine as N-source, same in preculture",2,2,2,2
+C,all,2,Heat 37°C,2,2,2,2
+C,all,2,Heat 40°C,2,2,2,2
+C,all,2,Heat 41°C,2,2,2,2
+C,all,2,Heat 42°C,2,2,2,2
+C,all,2,Heat 43°C,2,2,2,2
+C,all,2,Hog1 inhibitor TA47:2 2µM,2,2,2,2
+C,all,2,Hog1 inhibitor TA47:2 8uM,2,2,2,2
+C,all,2,Hydroxyurea 10mg/mL,2,2,2,2
+C,all,2,Hydroxyurea 15mg/mL,2,2,2,2
+C,all,2,Hygromycin 0.6mg/mL,2,2,1,1
+C,all,2,Hygromycin B 1.25mg/ml,2,2,1,1
+C,all,2,"Inositol depletion, no stress preculture",2,2,1,1
+C,all,2,"Inositol depletion, same in preculture",2,2,2,2
+C,all,2,"Iron depletion, same in preculture",2,2,2,2
+C,all,2,"Isoleucine as N-source, same in preculture",2,2,1,1
+C,all,2,KCl 1.45M,2,2,2,2
+C,all,2,KCl 2M,2,2,2,2
+C,all,2,"Lacking adenine, no stress preculture",2,2,2,2
+C,all,2,"Lacking all aminoacids, same in preculture",2,2,1,1
+C,all,2,"Lacking molybden, same in preculture",2,2,2,2
+C,all,2,Lactose 2%,2,2,2,2
+C,all,2,"Leucine as N-source, same in preculture",2,2,1,1
+C,all,2,"Leucine depletion, no stress preculture",2,2,2,2
+C,all,2,LiCl 150mM,2,2,2,2
+C,all,2,LiCl 225mM,2,2,2,2
+C,all,2,"Low ammonium sulphate, same in preculture",2,2,1,1
+C,all,2,"Lysine depletion, no stress preculture",2,2,2,2
+C,all,2,MMS 0.005%,2,2,2,2
+C,all,2,MMS 0.01%,2,2,2,2
+C,all,2,"Magnesium depletion, no stress preculture",2,2,2,2
+C,all,2,"Magnesium depletion, same in preculture",2,2,1,1
+C,all,2,Malic acid 52mg/ml,2,2,2,2
+C,all,2,Malic acid 62.5mg/ml,2,2,2,2
+C,all,2,Maltose 2%,2,2,2,2
+C,all,2,Maltose 8%,2,2,2,2
+C,all,2,"Manganese depletion, same in preculture",2,2,1,1
+C,all,2,Mannitol 2%,1,1,3,3
+C,all,2,Mannose 2%,2,2,2,2
+C,all,2,Melezitose 2%,2,2,2,2
+C,all,2,Melibiose 2%,2,2,1,1
+C,all,2,Mercaptoethanol 15mM,2,2,2,2
+C,all,2,Mercaptoethanol 30mM,2,2,1,1
+C,all,2,Methanol 10%,2,2,2,2
+C,all,2,Methanol 2%,2,2,2,2
+C,all,2,Methanol 5%,2,2,2,2
+C,all,2,Methanol 7.5%,2,2,2,2
+C,all,2,"Methionine as N-source, same in preculture",2,2,1,1
+C,all,2,"Methionine depletion, no stress preculture",2,2,2,2
+C,all,2,Methylglyoxal 2mM,2,2,2,2
+C,all,2,Methylglyoxal 4mM,2,2,1,1
+C,all,2,NaCl 0.85M,2,2,2,2
+C,all,2,NaCl 1.25M,2,2,2,2
+C,all,2,NiCl2 0.375mM,2,2,2,2
+C,all,2,NiCl2 0.75mM,2,2,2,2
+C,all,2,Nicotinamide depletion,2,2,2,2
+C,all,2,"Nicotinamide depletion, no stress preculture",2,2,2,2
+C,all,2,Noursethricine 100µg/mL,2,2,2,2
+C,all,2,Noursethricine 10µg/mL,2,2,1,1
+C,all,2,Noursethricine 5µg/ml,2,2,1,1
+C,all,2,"Ornithine as N-source, same in preculture",2,2,1,1
+C,all,2,Oxalic acid 12.5mg/ml,2,2,1,1
+C,all,2,Oxalic acid 8mg/ml,2,2,1,1
+C,all,2,"PABA depletion, no stress preculture",2,2,2,2
+C,all,2,"PABA depletion, same in preculture",2,2,1,1
+C,all,2,"Pantothenate depletion, no stress preculture",2,2,1,1
+C,all,2,"Pantothenate depletion, same in preculture",2,2,2,2
+C,all,2,Paramomycin 10mg/mL,2,2,1,1
+C,all,2,Paramomycin 15mg/mL,2,2,1,1
+C,all,2,Paraquat 250µg/mL,2,2,2,2
+C,all,2,Paraquat 400µg/mL,2,2,2,2
+C,all,2,"Phenylalanine as N-source, same in preculture",2,2,1,1
+C,all,2,"Phosphate depletion, no stress preculture",2,2,2,2
+C,all,2,"Phosphate depletion, same in preculture",2,2,1,1
+C,all,2,"Proline as N-source, same preculture",2,2,1,1
+C,all,2,"Pyridoxin depletion, same in preculture",2,2,2,2
+C,all,2,Raffinose 2%,2,2,1,1
+C,all,2,Rapamycin 0.5µg/mL,2,2,1,1
+C,all,2,Rapamycin 1µg/mL,2,2,1,1
+C,all,2,"Riboflavin depletion, same in preculture",2,2,1,1
+C,all,2,Selenomethionine 0.03mM,2,2,2,2
+C,all,2,Selenomethionine 0.06mM,2,2,1,1
+C,all,2,"Serine as N-source, same in preculture",2,2,1,1
+C,all,2,Sodium arsenite oxide 3.5mM,2,2,2,2
+C,all,2,Sodium arsenite oxide 5mM,2,2,2,2
+C,all,2,Sorbitol 2%,2,2,2,2
+C,all,2,Starch 1%,2,2,2,2
+C,all,2,Staurosporine 10ug/mL,2,2,2,2
+C,all,2,Staurosporine 1ug/mL,2,2,2,2
+C,all,2,Sucrose 2%,2,2,1,1
+C,all,2,Synthetic wine must 2%,2,2,2,2
+C,all,2,Tartaric acid 45mg/mL,2,2,2,2
+C,all,2,Tartaric acid 60mg/mL,2,2,2,2
+C,all,2,Thiabendazole 25µg/ml,2,2,2,2
+C,all,2,Thiabendazole 50µg/ml,2,2,2,2
+C,all,2,"Thiamine depletion, no stress preculture",2,2,2,2
+C,all,2,"Thiamine depletion, same in preculture",2,2,2,2
+C,all,2,"Threonine as N-source, same in preculture",2,2,1,1
+C,all,2,Trehalose 2%,2,2,2,2
+C,all,2,Trifluoperazine 100µM,1,1,3,3
+C,all,2,Trifluoperazine 50µM,2,2,2,2
+C,all,2,"Tryptophane as N-source, same in preculture",2,2,1,1
+C,all,2,"Tryptophane depletion, no stress preculture",2,2,2,2
+C,all,2,Tunicamycin 1.5µg/mL,2,2,1,1
+C,all,2,Tunicamycin 1µg/mL,2,2,1,1
+C,all,2,"Tyrosine as N-source, same in preculture",2,2,1,1
+C,all,2,"Uracil depletion, no stress preculture",2,2,2,2
+C,all,2,"Urea as N-source, same in preculture",2,2,1,1
+C,all,2,"Valine as N-source, same in preculture",2,2,1,1
+C,all,2,Xylitol 2%,2,2,2,2
+C,all,2,YPD,2,2,1,1
+C,all,2,"Zinc depletion, same in preculture",2,2,1,1
+C,all,2,pH 2,2,2,1,1
+C,all,2,pH 3.5,2,2,2,2
+C,all,2,pH 7,2,2,2,2
+C,all,2,"sodium depletion, same in preculture",2,2,2,2
+C,all,3,"1,10 Phenanthroline 2µM",2,1,2,3
+C,all,3,"1,10 phenantroline 4µM",2,1,2,3
+C,all,3,"1,2,4-Aminotriazole 300mM",2,1,2,3
+C,all,3,"1,2,4-Aminotriazole 450 mM",2,1,1,3
+C,all,3,6-azauracil 200µg/mL,2,1,2,3
+C,all,3,6-azauracil 300µg/mL,2,1,2,3
+C,all,3,6-azauracil 500µg/mL,2,1,2,3
+C,all,3,"Adenine as N-source, same in preculture",2,1,2,3
+C,all,3,"Alanine as N-source, same in preculture",2,1,1,3
+C,all,3,Anisomycin 0.5µg/mL,2,1,2,3
+C,all,3,Anisomycin 1µg/mL,2,1,2,3
+C,all,3,Arabinose 2%,2,1,2,3
+C,all,3,"Arginine as N-source, same in preculture",2,1,1,3
+C,all,3,"Asparagine as N-source, same in preculture",2,1,1,3
+C,all,3,"Aspartic acid as N-source, same in preculture",2,1,1,3
+C,all,3,"Biotin depletion, no stress preculture",2,1,2,3
+C,all,3,"Biotin depletion, same in preculture",1,2,3,1
+C,all,3,"Boron depletion, same in preculture",2,1,2,3
+C,all,3,Caffeine 1.5mg/mL,2,1,2,3
+C,all,3,Caffeine 2.25mg/mL,2,1,2,3
+C,all,3,"Calcium depletion, same in preculture",2,1,2,3
+C,all,3,"Calcium depletion, same in preculture (original run)",2,1,2,3
+C,all,3,Canavanine 100µg/mL,2,1,2,3
+C,all,3,Canavanine 2µg/mL,2,1,2,3
+C,all,3,Canavanine 3µg/mL,2,1,2,3
+C,all,3,CdCl2 100µM,2,1,1,3
+C,all,3,CdCl2 150µM,2,1,1,3
+C,all,3,Cisplatin 100µg/mL,2,1,2,3
+C,all,3,Cisplatin 150µg/mL,2,1,2,3
+C,all,3,Citric acid 46mg/mL,2,1,2,3
+C,all,3,Citric acid 55mg/mL,2,1,1,3
+C,all,3,Citric acid 62.5mg/mL,2,1,1,3
+C,all,3,"Citrulline as N-source, same in preculture",2,1,1,3
+C,all,3,Clotrimazole 1.5µM,2,1,2,3
+C,all,3,Clotrimazole 3µM,2,1,2,3
+C,all,3,CoCl2 0.015mM,2,1,1,3
+C,all,3,CoCl2 0.01mM,2,1,1,3
+C,all,3,Cold 16°C,2,1,2,3
+C,all,3,Cold 19°C,2,1,2,3
+C,all,3,Cold 24°C,2,1,2,3
+C,all,3,"Copper depletion, no stress preculture",2,1,2,3
+C,all,3,CuCl2 0.375mM,2,1,2,3
+C,all,3,CuCl2 0.75mM,2,1,2,3
+C,all,3,Cykloheximide 0.05µg/mL,2,1,2,3
+C,all,3,Cykloheximide 0.1µg/mL,2,1,2,3
+C,all,3,"Cytidine as N-source, same in preculture",1,2,3,2
+C,all,3,"Cytosine as N-source, same in preculture",2,2,1,2
+C,all,3,DHA 100mM,2,1,1,3
+C,all,3,DHA 200mM,2,1,2,3
+C,all,3,DMSO 0.25%,2,1,2,3
+C,all,3,DMSO 2%,2,1,2,3
+C,all,3,DMSO 4%,2,1,2,3
+C,all,3,DMSO 8%,2,1,2,3
+C,all,3,DTT 1.6mM,2,1,1,3
+C,all,3,DTT 1.8mM,2,1,2,3
+C,all,3,Ethanol 13%,2,1,2,3
+C,all,3,Ethanol 16%,2,1,2,3
+C,all,3,Ethanol 5%,2,1,1,3
+C,all,3,Ethanol 7%,2,1,1,3
+C,all,3,Ethanol growth 2%,2,1,2,3
+C,all,3,Formaldehyde 0.4mM,2,1,2,3
+C,all,3,Formaldehyde 1mM,2,1,2,3
+C,all,3,Formaldehyde 2mM,2,1,2,3
+C,all,3,Fructose 2%,2,1,2,3
+C,all,3,"GABA as N-source, same in preculture",2,1,1,3
+C,all,3,Galactose 2%,2,1,1,3
+C,all,3,Geneticin 2mM,2,1,2,3
+C,all,3,Geneticin 3mM,2,1,2,3
+C,all,3,Geneticin 4mM,2,1,2,3
+C,all,3,Glucose 0.5%,2,1,2,3
+C,all,3,Glucose 1%,2,1,2,3
+C,all,3,Glucose 16%,2,1,1,3
+C,all,3,Glucose 2%,2,1,2,3
+C,all,3,Glucose 32%,2,1,2,3
+C,all,3,Glucose 4%,2,1,1,3
+C,all,3,Glucose 8%,2,1,1,3
+C,all,3,"Glutathione as N-source, same in preculture",1,2,3,1
+C,all,3,Glycerol 2%,2,1,2,3
+C,all,3,"Glycine as N-source, no stress preculture",2,1,1,3
+C,all,3,"Glycine as N-source, same in preculture",1,2,3,2
+C,all,3,"Guanidine as N-source, same in preculture",2,1,2,3
+C,all,3,Heat 37°C,2,1,2,3
+C,all,3,Heat 40°C,2,1,2,3
+C,all,3,Heat 41°C,2,1,2,3
+C,all,3,Heat 42°C,2,1,2,3
+C,all,3,Heat 43°C,2,1,2,3
+C,all,3,Hog1 inhibitor TA47:2 2µM,2,1,2,3
+C,all,3,Hog1 inhibitor TA47:2 8uM,2,1,2,3
+C,all,3,Hydroxyurea 10mg/mL,2,1,2,3
+C,all,3,Hydroxyurea 15mg/mL,2,1,2,3
+C,all,3,Hygromycin 0.6mg/mL,2,1,1,3
+C,all,3,Hygromycin B 1.25mg/ml,2,1,1,3
+C,all,3,"Inositol depletion, no stress preculture",2,1,1,3
+C,all,3,"Inositol depletion, same in preculture",2,1,2,3
+C,all,3,"Iron depletion, same in preculture",2,1,2,3
+C,all,3,"Isoleucine as N-source, same in preculture",2,1,1,3
+C,all,3,KCl 1.45M,2,1,2,3
+C,all,3,KCl 2M,2,1,2,3
+C,all,3,"Lacking adenine, no stress preculture",2,1,2,3
+C,all,3,"Lacking all aminoacids, same in preculture",2,1,1,3
+C,all,3,"Lacking molybden, same in preculture",2,1,2,3
+C,all,3,Lactose 2%,2,1,2,3
+C,all,3,"Leucine as N-source, same in preculture",2,1,1,3
+C,all,3,"Leucine depletion, no stress preculture",2,1,2,3
+C,all,3,LiCl 150mM,2,1,2,3
+C,all,3,LiCl 225mM,2,1,2,3
+C,all,3,"Low ammonium sulphate, same in preculture",2,1,1,3
+C,all,3,"Lysine depletion, no stress preculture",2,1,2,3
+C,all,3,MMS 0.005%,2,1,2,3
+C,all,3,MMS 0.01%,2,1,2,3
+C,all,3,"Magnesium depletion, no stress preculture",2,1,2,3
+C,all,3,"Magnesium depletion, same in preculture",2,1,1,3
+C,all,3,Malic acid 52mg/ml,2,1,2,3
+C,all,3,Malic acid 62.5mg/ml,2,1,2,3
+C,all,3,Maltose 2%,2,1,2,3
+C,all,3,Maltose 8%,2,1,2,3
+C,all,3,"Manganese depletion, same in preculture",2,1,1,3
+C,all,3,Mannitol 2%,1,1,3,3
+C,all,3,Mannose 2%,2,1,2,3
+C,all,3,Melezitose 2%,2,1,2,3
+C,all,3,Melibiose 2%,2,1,1,3
+C,all,3,Mercaptoethanol 15mM,2,1,2,3
+C,all,3,Mercaptoethanol 30mM,2,1,1,3
+C,all,3,Methanol 10%,2,1,2,3
+C,all,3,Methanol 2%,2,1,2,3
+C,all,3,Methanol 5%,2,1,2,3
+C,all,3,Methanol 7.5%,2,1,2,3
+C,all,3,"Methionine as N-source, same in preculture",2,1,1,3
+C,all,3,"Methionine depletion, no stress preculture",2,1,2,3
+C,all,3,Methylglyoxal 2mM,2,1,2,3
+C,all,3,Methylglyoxal 4mM,2,1,1,3
+C,all,3,NaCl 0.85M,2,1,2,3
+C,all,3,NaCl 1.25M,2,1,2,3
+C,all,3,NiCl2 0.375mM,2,1,2,3
+C,all,3,NiCl2 0.75mM,2,1,2,3
+C,all,3,Nicotinamide depletion,2,1,2,3
+C,all,3,"Nicotinamide depletion, no stress preculture",2,1,2,3
+C,all,3,Noursethricine 100µg/mL,2,1,2,3
+C,all,3,Noursethricine 10µg/mL,2,1,1,3
+C,all,3,Noursethricine 5µg/ml,2,1,1,3
+C,all,3,"Ornithine as N-source, same in preculture",2,1,1,3
+C,all,3,Oxalic acid 12.5mg/ml,2,1,1,3
+C,all,3,Oxalic acid 8mg/ml,2,1,1,3
+C,all,3,"PABA depletion, no stress preculture",2,1,2,3
+C,all,3,"PABA depletion, same in preculture",2,1,1,3
+C,all,3,"Pantothenate depletion, no stress preculture",2,1,1,3
+C,all,3,"Pantothenate depletion, same in preculture",2,1,2,3
+C,all,3,Paramomycin 10mg/mL,2,1,1,3
+C,all,3,Paramomycin 15mg/mL,2,1,1,3
+C,all,3,Paraquat 250µg/mL,2,1,2,3
+C,all,3,Paraquat 400µg/mL,2,1,2,3
+C,all,3,"Phenylalanine as N-source, same in preculture",2,1,1,3
+C,all,3,"Phosphate depletion, no stress preculture",2,1,2,3
+C,all,3,"Phosphate depletion, same in preculture",2,2,1,2
+C,all,3,"Proline as N-source, same preculture",2,1,1,3
+C,all,3,"Pyridoxin depletion, same in preculture",2,1,2,3
+C,all,3,Raffinose 2%,2,1,1,3
+C,all,3,Rapamycin 0.5µg/mL,2,1,1,3
+C,all,3,Rapamycin 1µg/mL,2,1,1,3
+C,all,3,"Riboflavin depletion, same in preculture",2,1,1,3
+C,all,3,Selenomethionine 0.03mM,2,1,2,3
+C,all,3,Selenomethionine 0.06mM,2,1,1,3
+C,all,3,"Serine as N-source, same in preculture",2,1,1,3
+C,all,3,Sodium arsenite oxide 3.5mM,2,1,2,3
+C,all,3,Sodium arsenite oxide 5mM,2,1,2,3
+C,all,3,Sorbitol 2%,2,1,2,3
+C,all,3,Starch 1%,2,1,2,3
+C,all,3,Staurosporine 10ug/mL,2,1,2,3
+C,all,3,Staurosporine 1ug/mL,2,1,2,3
+C,all,3,Sucrose 2%,2,1,1,3
+C,all,3,Synthetic wine must 2%,2,1,2,3
+C,all,3,Tartaric acid 45mg/mL,2,1,2,3
+C,all,3,Tartaric acid 60mg/mL,2,1,2,3
+C,all,3,Thiabendazole 25µg/ml,2,1,2,3
+C,all,3,Thiabendazole 50µg/ml,2,1,2,3
+C,all,3,"Thiamine depletion, no stress preculture",2,1,2,3
+C,all,3,"Thiamine depletion, same in preculture",2,1,2,3
+C,all,3,"Threonine as N-source, same in preculture",2,1,1,3
+C,all,3,Trehalose 2%,2,1,2,3
+C,all,3,Trifluoperazine 100µM,1,1,3,3
+C,all,3,Trifluoperazine 50µM,2,1,2,3
+C,all,3,"Tryptophane as N-source, same in preculture",2,1,1,3
+C,all,3,"Tryptophane depletion, no stress preculture",2,1,2,3
+C,all,3,Tunicamycin 1.5µg/mL,2,1,1,3
+C,all,3,Tunicamycin 1µg/mL,2,1,1,3
+C,all,3,"Tyrosine as N-source, same in preculture",2,1,1,3
+C,all,3,"Uracil depletion, no stress preculture",2,1,2,3
+C,all,3,"Urea as N-source, same in preculture",2,2,1,2
+C,all,3,"Valine as N-source, same in preculture",2,1,1,3
+C,all,3,Xylitol 2%,2,1,2,3
+C,all,3,YPD,2,1,1,3
+C,all,3,"Zinc depletion, same in preculture",2,2,1,2
+C,all,3,pH 2,2,1,1,3
+C,all,3,pH 3.5,2,1,2,3
+C,all,3,pH 7,2,1,2,3
+C,all,3,"sodium depletion, same in preculture",2,1,2,3
+C,all,5,"1,10 Phenanthroline 2µM",2,2,2,3
+C,all,5,"1,10 phenantroline 4µM",2,2,2,3
+C,all,5,"1,2,4-Aminotriazole 300mM",2,2,2,3
+C,all,5,"1,2,4-Aminotriazole 450 mM",2,2,1,3
+C,all,5,6-azauracil 200µg/mL,2,2,2,3
+C,all,5,6-azauracil 300µg/mL,2,2,2,3
+C,all,5,6-azauracil 500µg/mL,2,2,2,3
+C,all,5,"Adenine as N-source, same in preculture",2,2,2,3
+C,all,5,"Alanine as N-source, same in preculture",2,2,1,3
+C,all,5,Anisomycin 0.5µg/mL,2,2,2,3
+C,all,5,Anisomycin 1µg/mL,2,2,2,3
+C,all,5,Arabinose 2%,2,2,2,3
+C,all,5,"Arginine as N-source, same in preculture",2,2,1,3
+C,all,5,"Asparagine as N-source, same in preculture",2,2,1,3
+C,all,5,"Aspartic acid as N-source, same in preculture",2,2,1,3
+C,all,5,"Biotin depletion, no stress preculture",2,2,2,3
+C,all,5,"Biotin depletion, same in preculture",1,1,3,1
+C,all,5,"Boron depletion, same in preculture",2,2,2,3
+C,all,5,Caffeine 1.5mg/mL,2,2,2,3
+C,all,5,Caffeine 2.25mg/mL,2,2,2,3
+C,all,5,"Calcium depletion, same in preculture",2,2,2,3
+C,all,5,"Calcium depletion, same in preculture (original run)",2,2,2,3
+C,all,5,Canavanine 100µg/mL,2,2,2,3
+C,all,5,Canavanine 2µg/mL,2,2,2,3
+C,all,5,Canavanine 3µg/mL,2,2,2,3
+C,all,5,CdCl2 100µM,2,2,1,3
+C,all,5,CdCl2 150µM,2,2,1,3
+C,all,5,Cisplatin 100µg/mL,2,2,2,3
+C,all,5,Cisplatin 150µg/mL,2,2,2,3
+C,all,5,Citric acid 46mg/mL,2,2,2,3
+C,all,5,Citric acid 55mg/mL,2,2,1,3
+C,all,5,Citric acid 62.5mg/mL,2,2,1,3
+C,all,5,"Citrulline as N-source, same in preculture",2,2,1,3
+C,all,5,Clotrimazole 1.5µM,2,2,2,3
+C,all,5,Clotrimazole 3µM,2,2,2,3
+C,all,5,CoCl2 0.015mM,2,2,1,3
+C,all,5,CoCl2 0.01mM,2,2,1,3
+C,all,5,Cold 16°C,2,2,2,3
+C,all,5,Cold 19°C,2,2,2,3
+C,all,5,Cold 24°C,2,2,2,3
+C,all,5,"Copper depletion, no stress preculture",2,2,2,3
+C,all,5,CuCl2 0.375mM,2,2,2,3
+C,all,5,CuCl2 0.75mM,2,2,2,3
+C,all,5,Cykloheximide 0.05µg/mL,2,2,2,3
+C,all,5,Cykloheximide 0.1µg/mL,2,2,2,3
+C,all,5,"Cytidine as N-source, same in preculture",1,2,3,2
+C,all,5,"Cytosine as N-source, same in preculture",2,2,1,2
+C,all,5,DHA 100mM,2,2,1,3
+C,all,5,DHA 200mM,2,2,2,3
+C,all,5,DMSO 0.25%,2,2,2,3
+C,all,5,DMSO 2%,2,2,2,3
+C,all,5,DMSO 4%,2,2,2,3
+C,all,5,DMSO 8%,2,2,2,3
+C,all,5,DTT 1.6mM,2,2,1,3
+C,all,5,DTT 1.8mM,2,2,2,3
+C,all,5,Ethanol 13%,2,2,2,3
+C,all,5,Ethanol 16%,2,2,2,3
+C,all,5,Ethanol 5%,2,2,1,3
+C,all,5,Ethanol 7%,2,2,1,3
+C,all,5,Ethanol growth 2%,2,2,2,3
+C,all,5,Formaldehyde 0.4mM,2,2,2,3
+C,all,5,Formaldehyde 1mM,2,2,2,3
+C,all,5,Formaldehyde 2mM,2,2,2,3
+C,all,5,Fructose 2%,2,2,2,3
+C,all,5,"GABA as N-source, same in preculture",2,2,1,3
+C,all,5,Galactose 2%,2,2,1,3
+C,all,5,Geneticin 2mM,2,2,2,3
+C,all,5,Geneticin 3mM,2,2,2,3
+C,all,5,Geneticin 4mM,2,2,2,3
+C,all,5,Glucose 0.5%,2,2,2,3
+C,all,5,Glucose 1%,2,2,2,3
+C,all,5,Glucose 16%,2,2,1,3
+C,all,5,Glucose 2%,2,2,2,3
+C,all,5,Glucose 32%,2,2,2,3
+C,all,5,Glucose 4%,2,2,1,3
+C,all,5,Glucose 8%,2,2,1,3
+C,all,5,"Glutathione as N-source, same in preculture",1,2,3,2
+C,all,5,Glycerol 2%,2,2,2,3
+C,all,5,"Glycine as N-source, no stress preculture",2,2,1,3
+C,all,5,"Glycine as N-source, same in preculture",1,2,3,2
+C,all,5,"Guanidine as N-source, same in preculture",2,2,2,3
+C,all,5,Heat 37°C,2,2,2,3
+C,all,5,Heat 40°C,2,2,2,3
+C,all,5,Heat 41°C,2,2,2,3
+C,all,5,Heat 42°C,2,2,2,3
+C,all,5,Heat 43°C,2,2,2,3
+C,all,5,Hog1 inhibitor TA47:2 2µM,2,2,2,3
+C,all,5,Hog1 inhibitor TA47:2 8uM,2,2,2,3
+C,all,5,Hydroxyurea 10mg/mL,2,2,2,3
+C,all,5,Hydroxyurea 15mg/mL,2,2,2,3
+C,all,5,Hygromycin 0.6mg/mL,2,2,1,3
+C,all,5,Hygromycin B 1.25mg/ml,2,2,1,3
+C,all,5,"Inositol depletion, no stress preculture",2,2,1,3
+C,all,5,"Inositol depletion, same in preculture",2,2,2,3
+C,all,5,"Iron depletion, same in preculture",2,2,2,3
+C,all,5,"Isoleucine as N-source, same in preculture",2,2,1,3
+C,all,5,KCl 1.45M,2,2,2,3
+C,all,5,KCl 2M,2,2,2,3
+C,all,5,"Lacking adenine, no stress preculture",2,2,2,3
+C,all,5,"Lacking all aminoacids, same in preculture",2,2,1,3
+C,all,5,"Lacking molybden, same in preculture",2,2,2,3
+C,all,5,Lactose 2%,2,2,2,3
+C,all,5,"Leucine as N-source, same in preculture",2,2,1,3
+C,all,5,"Leucine depletion, no stress preculture",2,2,2,3
+C,all,5,LiCl 150mM,2,2,2,3
+C,all,5,LiCl 225mM,2,2,2,3
+C,all,5,"Low ammonium sulphate, same in preculture",2,2,1,3
+C,all,5,"Lysine depletion, no stress preculture",2,2,2,3
+C,all,5,MMS 0.005%,2,2,2,3
+C,all,5,MMS 0.01%,2,2,2,3
+C,all,5,"Magnesium depletion, no stress preculture",2,2,2,3
+C,all,5,"Magnesium depletion, same in preculture",2,2,1,3
+C,all,5,Malic acid 52mg/ml,2,2,2,3
+C,all,5,Malic acid 62.5mg/ml,2,2,2,3
+C,all,5,Maltose 2%,2,2,2,3
+C,all,5,Maltose 8%,2,2,2,3
+C,all,5,"Manganese depletion, same in preculture",2,2,1,3
+C,all,5,Mannitol 2%,1,2,3,3
+C,all,5,Mannose 2%,2,2,2,3
+C,all,5,Melezitose 2%,2,2,2,3
+C,all,5,Melibiose 2%,2,2,1,3
+C,all,5,Mercaptoethanol 15mM,2,2,2,3
+C,all,5,Mercaptoethanol 30mM,2,2,1,3
+C,all,5,Methanol 10%,2,2,2,3
+C,all,5,Methanol 2%,2,2,2,3
+C,all,5,Methanol 5%,2,2,2,3
+C,all,5,Methanol 7.5%,2,2,2,3
+C,all,5,"Methionine as N-source, same in preculture",2,2,1,3
+C,all,5,"Methionine depletion, no stress preculture",2,2,2,3
+C,all,5,Methylglyoxal 2mM,2,2,2,3
+C,all,5,Methylglyoxal 4mM,2,2,1,3
+C,all,5,NaCl 0.85M,2,2,2,3
+C,all,5,NaCl 1.25M,2,2,2,3
+C,all,5,NiCl2 0.375mM,2,2,2,3
+C,all,5,NiCl2 0.75mM,2,2,2,3
+C,all,5,Nicotinamide depletion,2,2,2,3
+C,all,5,"Nicotinamide depletion, no stress preculture",2,2,2,3
+C,all,5,Noursethricine 100µg/mL,2,2,2,3
+C,all,5,Noursethricine 10µg/mL,2,2,1,3
+C,all,5,Noursethricine 5µg/ml,2,2,1,3
+C,all,5,"Ornithine as N-source, same in preculture",2,2,1,3
+C,all,5,Oxalic acid 12.5mg/ml,2,2,1,3
+C,all,5,Oxalic acid 8mg/ml,2,2,1,3
+C,all,5,"PABA depletion, no stress preculture",2,2,2,3
+C,all,5,"PABA depletion, same in preculture",2,2,1,3
+C,all,5,"Pantothenate depletion, no stress preculture",2,2,1,3
+C,all,5,"Pantothenate depletion, same in preculture",2,2,2,3
+C,all,5,Paramomycin 10mg/mL,2,2,1,3
+C,all,5,Paramomycin 15mg/mL,2,2,1,3
+C,all,5,Paraquat 250µg/mL,2,2,2,3
+C,all,5,Paraquat 400µg/mL,2,2,2,3
+C,all,5,"Phenylalanine as N-source, same in preculture",2,2,1,3
+C,all,5,"Phosphate depletion, no stress preculture",2,2,2,3
+C,all,5,"Phosphate depletion, same in preculture",2,2,1,2
+C,all,5,"Proline as N-source, same preculture",2,2,1,3
+C,all,5,"Pyridoxin depletion, same in preculture",2,2,2,3
+C,all,5,Raffinose 2%,2,2,1,3
+C,all,5,Rapamycin 0.5µg/mL,2,2,1,3
+C,all,5,Rapamycin 1µg/mL,2,2,1,3
+C,all,5,"Riboflavin depletion, same in preculture",2,2,1,3
+C,all,5,Selenomethionine 0.03mM,2,2,2,3
+C,all,5,Selenomethionine 0.06mM,2,2,1,3
+C,all,5,"Serine as N-source, same in preculture",2,2,1,3
+C,all,5,Sodium arsenite oxide 3.5mM,2,2,2,3
+C,all,5,Sodium arsenite oxide 5mM,2,2,2,3
+C,all,5,Sorbitol 2%,2,2,2,3
+C,all,5,Starch 1%,2,2,2,3
+C,all,5,Staurosporine 10ug/mL,2,2,2,3
+C,all,5,Staurosporine 1ug/mL,2,2,2,3
+C,all,5,Sucrose 2%,2,2,1,3
+C,all,5,Synthetic wine must 2%,2,2,2,3
+C,all,5,Tartaric acid 45mg/mL,2,2,2,3
+C,all,5,Tartaric acid 60mg/mL,2,2,2,3
+C,all,5,Thiabendazole 25µg/ml,2,2,2,3
+C,all,5,Thiabendazole 50µg/ml,2,2,2,3
+C,all,5,"Thiamine depletion, no stress preculture",2,2,2,3
+C,all,5,"Thiamine depletion, same in preculture",2,2,2,3
+C,all,5,"Threonine as N-source, same in preculture",2,2,1,3
+C,all,5,Trehalose 2%,2,2,2,3
+C,all,5,Trifluoperazine 100µM,1,2,3,3
+C,all,5,Trifluoperazine 50µM,2,2,2,3
+C,all,5,"Tryptophane as N-source, same in preculture",2,2,1,3
+C,all,5,"Tryptophane depletion, no stress preculture",2,2,2,3
+C,all,5,Tunicamycin 1.5µg/mL,2,2,1,3
+C,all,5,Tunicamycin 1µg/mL,2,2,1,3
+C,all,5,"Tyrosine as N-source, same in preculture",2,2,1,3
+C,all,5,"Uracil depletion, no stress preculture",2,2,2,3
+C,all,5,"Urea as N-source, same in preculture",2,2,1,2
+C,all,5,"Valine as N-source, same in preculture",2,2,1,3
+C,all,5,Xylitol 2%,2,2,2,3
+C,all,5,YPD,2,2,1,3
+C,all,5,"Zinc depletion, same in preculture",2,2,1,2
+C,all,5,pH 2,2,2,1,3
+C,all,5,pH 3.5,2,2,2,3
+C,all,5,pH 7,2,2,2,3
+C,all,5,"sodium depletion, same in preculture",2,2,2,3
+C,all,full,"1,10 Phenanthroline 2µM",2,2,2,3
+C,all,full,"1,10 phenantroline 4µM",2,2,2,3
+C,all,full,"1,2,4-Aminotriazole 300mM",2,2,2,3
+C,all,full,"1,2,4-Aminotriazole 450 mM",2,2,1,3
+C,all,full,6-azauracil 200µg/mL,2,2,2,3
+C,all,full,6-azauracil 300µg/mL,2,2,2,3
+C,all,full,6-azauracil 500µg/mL,2,2,2,3
+C,all,full,"Adenine as N-source, same in preculture",2,2,2,3
+C,all,full,"Alanine as N-source, same in preculture",2,2,1,3
+C,all,full,Anisomycin 0.5µg/mL,2,2,2,3
+C,all,full,Anisomycin 1µg/mL,2,2,2,3
+C,all,full,Arabinose 2%,2,2,2,3
+C,all,full,"Arginine as N-source, same in preculture",2,2,1,3
+C,all,full,"Asparagine as N-source, same in preculture",2,2,1,3
+C,all,full,"Aspartic acid as N-source, same in preculture",2,2,1,3
+C,all,full,"Biotin depletion, no stress preculture",2,2,2,3
+C,all,full,"Biotin depletion, same in preculture",1,2,3,2
+C,all,full,"Boron depletion, same in preculture",2,2,2,3
+C,all,full,Caffeine 1.5mg/mL,2,2,2,3
+C,all,full,Caffeine 2.25mg/mL,2,2,2,3
+C,all,full,"Calcium depletion, same in preculture",2,2,2,3
+C,all,full,"Calcium depletion, same in preculture (original run)",2,2,2,3
+C,all,full,Canavanine 100µg/mL,2,2,2,3
+C,all,full,Canavanine 2µg/mL,2,2,2,3
+C,all,full,Canavanine 3µg/mL,2,2,2,3
+C,all,full,CdCl2 100µM,2,2,1,3
+C,all,full,CdCl2 150µM,2,2,1,3
+C,all,full,Cisplatin 100µg/mL,2,2,2,3
+C,all,full,Cisplatin 150µg/mL,2,2,2,3
+C,all,full,Citric acid 46mg/mL,2,2,2,3
+C,all,full,Citric acid 55mg/mL,2,2,1,3
+C,all,full,Citric acid 62.5mg/mL,2,2,1,3
+C,all,full,"Citrulline as N-source, same in preculture",2,2,1,3
+C,all,full,Clotrimazole 1.5µM,2,2,2,3
+C,all,full,Clotrimazole 3µM,2,2,2,3
+C,all,full,CoCl2 0.015mM,2,2,1,3
+C,all,full,CoCl2 0.01mM,2,2,1,3
+C,all,full,Cold 16°C,2,2,2,3
+C,all,full,Cold 19°C,2,2,2,3
+C,all,full,Cold 24°C,2,2,2,3
+C,all,full,"Copper depletion, no stress preculture",2,2,2,3
+C,all,full,CuCl2 0.375mM,2,2,2,3
+C,all,full,CuCl2 0.75mM,2,2,2,3
+C,all,full,Cykloheximide 0.05µg/mL,2,2,2,3
+C,all,full,Cykloheximide 0.1µg/mL,2,2,2,3
+C,all,full,"Cytidine as N-source, same in preculture",1,2,3,3
+C,all,full,"Cytosine as N-source, same in preculture",2,2,1,3
+C,all,full,DHA 100mM,2,2,1,3
+C,all,full,DHA 200mM,2,2,2,3
+C,all,full,DMSO 0.25%,2,2,2,3
+C,all,full,DMSO 2%,2,2,2,3
+C,all,full,DMSO 4%,2,2,2,3
+C,all,full,DMSO 8%,2,2,2,3
+C,all,full,DTT 1.6mM,2,2,1,3
+C,all,full,DTT 1.8mM,2,2,2,3
+C,all,full,Ethanol 13%,2,2,2,3
+C,all,full,Ethanol 16%,2,2,2,3
+C,all,full,Ethanol 5%,2,2,1,3
+C,all,full,Ethanol 7%,2,2,1,3
+C,all,full,Ethanol growth 2%,2,2,2,3
+C,all,full,Formaldehyde 0.4mM,2,2,2,3
+C,all,full,Formaldehyde 1mM,2,2,2,3
+C,all,full,Formaldehyde 2mM,2,2,2,3
+C,all,full,Fructose 2%,2,2,2,3
+C,all,full,"GABA as N-source, same in preculture",2,2,1,3
+C,all,full,Galactose 2%,2,2,1,3
+C,all,full,Geneticin 2mM,2,2,2,3
+C,all,full,Geneticin 3mM,2,2,2,3
+C,all,full,Geneticin 4mM,2,2,2,3
+C,all,full,Glucose 0.5%,2,2,2,3
+C,all,full,Glucose 1%,2,2,2,3
+C,all,full,Glucose 16%,2,2,1,3
+C,all,full,Glucose 2%,2,2,2,3
+C,all,full,Glucose 32%,2,2,2,3
+C,all,full,Glucose 4%,2,2,1,3
+C,all,full,Glucose 8%,2,2,1,3
+C,all,full,"Glutathione as N-source, same in preculture",1,1,3,1
+C,all,full,Glycerol 2%,2,2,2,3
+C,all,full,"Glycine as N-source, no stress preculture",2,2,1,3
+C,all,full,"Glycine as N-source, same in preculture",1,2,3,3
+C,all,full,"Guanidine as N-source, same in preculture",2,2,2,3
+C,all,full,Heat 37°C,2,2,2,3
+C,all,full,Heat 40°C,2,2,2,3
+C,all,full,Heat 41°C,2,2,2,3
+C,all,full,Heat 42°C,2,2,2,3
+C,all,full,Heat 43°C,2,2,2,3
+C,all,full,Hog1 inhibitor TA47:2 2µM,2,2,2,3
+C,all,full,Hog1 inhibitor TA47:2 8uM,2,2,2,3
+C,all,full,Hydroxyurea 10mg/mL,2,2,2,3
+C,all,full,Hydroxyurea 15mg/mL,2,2,2,3
+C,all,full,Hygromycin 0.6mg/mL,2,2,1,3
+C,all,full,Hygromycin B 1.25mg/ml,2,2,1,3
+C,all,full,"Inositol depletion, no stress preculture",2,2,1,3
+C,all,full,"Inositol depletion, same in preculture",2,2,2,3
+C,all,full,"Iron depletion, same in preculture",2,2,2,3
+C,all,full,"Isoleucine as N-source, same in preculture",2,2,1,3
+C,all,full,KCl 1.45M,2,2,2,3
+C,all,full,KCl 2M,2,2,2,3
+C,all,full,"Lacking adenine, no stress preculture",2,2,2,3
+C,all,full,"Lacking all aminoacids, same in preculture",2,2,1,3
+C,all,full,"Lacking molybden, same in preculture",2,2,2,3
+C,all,full,Lactose 2%,2,2,2,3
+C,all,full,"Leucine as N-source, same in preculture",2,2,1,3
+C,all,full,"Leucine depletion, no stress preculture",2,2,2,3
+C,all,full,LiCl 150mM,2,2,2,3
+C,all,full,LiCl 225mM,2,2,2,3
+C,all,full,"Low ammonium sulphate, same in preculture",2,2,1,3
+C,all,full,"Lysine depletion, no stress preculture",2,2,2,3
+C,all,full,MMS 0.005%,2,2,2,3
+C,all,full,MMS 0.01%,2,2,2,3
+C,all,full,"Magnesium depletion, no stress preculture",2,2,2,3
+C,all,full,"Magnesium depletion, same in preculture",2,2,1,3
+C,all,full,Malic acid 52mg/ml,2,2,2,3
+C,all,full,Malic acid 62.5mg/ml,2,2,2,3
+C,all,full,Maltose 2%,2,2,2,3
+C,all,full,Maltose 8%,2,2,2,3
+C,all,full,"Manganese depletion, same in preculture",2,2,1,3
+C,all,full,Mannitol 2%,1,2,3,3
+C,all,full,Mannose 2%,2,2,2,3
+C,all,full,Melezitose 2%,2,2,2,3
+C,all,full,Melibiose 2%,2,2,1,3
+C,all,full,Mercaptoethanol 15mM,2,2,2,3
+C,all,full,Mercaptoethanol 30mM,2,2,1,3
+C,all,full,Methanol 10%,2,2,2,3
+C,all,full,Methanol 2%,2,2,2,3
+C,all,full,Methanol 5%,2,2,2,3
+C,all,full,Methanol 7.5%,2,2,2,3
+C,all,full,"Methionine as N-source, same in preculture",2,2,1,3
+C,all,full,"Methionine depletion, no stress preculture",2,2,2,3
+C,all,full,Methylglyoxal 2mM,2,2,2,3
+C,all,full,Methylglyoxal 4mM,2,2,1,3
+C,all,full,NaCl 0.85M,2,2,2,3
+C,all,full,NaCl 1.25M,2,2,2,3
+C,all,full,NiCl2 0.375mM,2,2,2,3
+C,all,full,NiCl2 0.75mM,2,2,2,3
+C,all,full,Nicotinamide depletion,2,2,2,3
+C,all,full,"Nicotinamide depletion, no stress preculture",2,2,2,3
+C,all,full,Noursethricine 100µg/mL,2,2,2,3
+C,all,full,Noursethricine 10µg/mL,2,2,1,3
+C,all,full,Noursethricine 5µg/ml,2,2,1,3
+C,all,full,"Ornithine as N-source, same in preculture",2,2,1,3
+C,all,full,Oxalic acid 12.5mg/ml,2,2,1,3
+C,all,full,Oxalic acid 8mg/ml,2,2,1,3
+C,all,full,"PABA depletion, no stress preculture",2,2,2,3
+C,all,full,"PABA depletion, same in preculture",2,2,1,3
+C,all,full,"Pantothenate depletion, no stress preculture",2,2,1,3
+C,all,full,"Pantothenate depletion, same in preculture",2,2,2,3
+C,all,full,Paramomycin 10mg/mL,2,2,1,3
+C,all,full,Paramomycin 15mg/mL,2,2,1,3
+C,all,full,Paraquat 250µg/mL,2,2,2,3
+C,all,full,Paraquat 400µg/mL,2,2,2,3
+C,all,full,"Phenylalanine as N-source, same in preculture",2,2,1,3
+C,all,full,"Phosphate depletion, no stress preculture",2,2,2,3
+C,all,full,"Phosphate depletion, same in preculture",2,2,1,3
+C,all,full,"Proline as N-source, same preculture",2,2,1,3
+C,all,full,"Pyridoxin depletion, same in preculture",2,2,2,3
+C,all,full,Raffinose 2%,2,2,1,3
+C,all,full,Rapamycin 0.5µg/mL,2,2,1,3
+C,all,full,Rapamycin 1µg/mL,2,2,1,3
+C,all,full,"Riboflavin depletion, same in preculture",2,2,1,3
+C,all,full,Selenomethionine 0.03mM,2,2,2,3
+C,all,full,Selenomethionine 0.06mM,2,2,1,3
+C,all,full,"Serine as N-source, same in preculture",2,2,1,3
+C,all,full,Sodium arsenite oxide 3.5mM,2,2,2,3
+C,all,full,Sodium arsenite oxide 5mM,2,2,2,3
+C,all,full,Sorbitol 2%,2,2,2,3
+C,all,full,Starch 1%,2,2,2,3
+C,all,full,Staurosporine 10ug/mL,2,2,2,3
+C,all,full,Staurosporine 1ug/mL,2,2,2,3
+C,all,full,Sucrose 2%,2,2,1,3
+C,all,full,Synthetic wine must 2%,2,2,2,3
+C,all,full,Tartaric acid 45mg/mL,2,2,2,3
+C,all,full,Tartaric acid 60mg/mL,2,2,2,3
+C,all,full,Thiabendazole 25µg/ml,2,2,2,3
+C,all,full,Thiabendazole 50µg/ml,2,2,2,3
+C,all,full,"Thiamine depletion, no stress preculture",2,2,2,3
+C,all,full,"Thiamine depletion, same in preculture",2,2,2,3
+C,all,full,"Threonine as N-source, same in preculture",2,2,1,3
+C,all,full,Trehalose 2%,2,2,2,3
+C,all,full,Trifluoperazine 100µM,1,2,3,2
+C,all,full,Trifluoperazine 50µM,2,2,2,2
+C,all,full,"Tryptophane as N-source, same in preculture",2,2,1,3
+C,all,full,"Tryptophane depletion, no stress preculture",2,2,2,3
+C,all,full,Tunicamycin 1.5µg/mL,2,2,1,3
+C,all,full,Tunicamycin 1µg/mL,2,2,1,3
+C,all,full,"Tyrosine as N-source, same in preculture",2,2,1,3
+C,all,full,"Uracil depletion, no stress preculture",2,2,2,3
+C,all,full,"Urea as N-source, same in preculture",2,2,1,3
+C,all,full,"Valine as N-source, same in preculture",2,2,1,3
+C,all,full,Xylitol 2%,2,2,2,3
+C,all,full,YPD,2,2,1,2
+C,all,full,"Zinc depletion, same in preculture",2,2,1,3
+C,all,full,pH 2,2,2,1,3
+C,all,full,pH 3.5,2,2,2,3
+C,all,full,pH 7,2,2,2,3
+C,all,full,"sodium depletion, same in preculture",2,2,2,3
+D,all,10,CaCl2,2,2,3,1
+D,all,10,Caffeine,2,2,3,3
+D,all,10,CdCl2,2,2,3,1
+D,all,10,CongoRed,2,2,3,1
+D,all,10,CuSO4,1,1,2,2
+D,all,10,EtOH,2,2,3,3
+D,all,10,H2O2,2,2,3,3
+D,all,10,LiCl,1,1,2,2
+D,all,10,MM,2,2,3,3
+D,all,10,NaCl,1,1,2,2
+D,all,10,SDS,2,2,3,1
+D,all,10,X37C,2,2,1,3
+D,all,10,YPKOAc,2,2,3,1
+D,all,2,CaCl2,2,2,3,3
+D,all,2,Caffeine,2,2,3,3
+D,all,2,CdCl2,2,2,3,3
+D,all,2,CongoRed,2,2,3,3
+D,all,2,CuSO4,1,1,2,2
+D,all,2,EtOH,2,2,3,3
+D,all,2,H2O2,2,2,3,3
+D,all,2,LiCl,1,1,2,2
+D,all,2,MM,2,2,3,3
+D,all,2,NaCl,1,1,2,2
+D,all,2,SDS,2,2,3,3
+D,all,2,X37C,2,2,1,1
+D,all,2,YPKOAc,2,2,3,3
+D,all,3,CaCl2,2,2,3,3
+D,all,3,Caffeine,2,2,3,2
+D,all,3,CdCl2,2,2,3,3
+D,all,3,CongoRed,2,2,3,3
+D,all,3,CuSO4,1,2,2,3
+D,all,3,EtOH,2,2,3,2
+D,all,3,H2O2,2,2,3,2
+D,all,3,LiCl,1,1,2,1
+D,all,3,MM,2,2,3,2
+D,all,3,NaCl,1,1,2,1
+D,all,3,SDS,2,2,3,3
+D,all,3,X37C,2,2,1,2
+D,all,3,YPKOAc,2,2,3,2
+D,all,5,CaCl2,2,2,3,3
+D,all,5,Caffeine,2,2,3,3
+D,all,5,CdCl2,2,2,3,2
+D,all,5,CongoRed,2,2,3,3
+D,all,5,CuSO4,1,2,2,2
+D,all,5,EtOH,2,2,3,3
+D,all,5,H2O2,2,2,3,2
+D,all,5,LiCl,1,1,2,1
+D,all,5,MM,2,2,3,3
+D,all,5,NaCl,1,1,2,1
+D,all,5,SDS,2,2,3,2
+D,all,5,X37C,2,2,1,3
+D,all,5,YPKOAc,2,2,3,3
+D,all,full,CaCl2,2,2,3,3
+D,all,full,Caffeine,2,2,3,3
+D,all,full,CdCl2,2,2,3,3
+D,all,full,CongoRed,2,2,3,3
+D,all,full,CuSO4,1,1,2,2
+D,all,full,EtOH,2,2,3,3
+D,all,full,H2O2,2,2,3,3
+D,all,full,LiCl,1,1,2,2
+D,all,full,MM,2,2,3,3
+D,all,full,NaCl,1,1,2,2
+D,all,full,SDS,2,2,3,3
+D,all,full,X37C,2,2,1,1
+D,all,full,YPKOAc,2,2,3,3
+E,all,10,Cadmium_Chloride,2,1,2,3
+E,all,10,Caffeine,1,2,3,1
+E,all,10,Calcium_Chloride,2,1,2,3
+E,all,10,Cisplatin,2,1,2,3
+E,all,10,Cobalt_Chloride,2,1,1,3
+E,all,10,Congo_red,1,2,3,2
+E,all,10,Copper,2,1,1,3
+E,all,10,Cycloheximide,2,2,2,2
+E,all,10,Diamide,2,2,2,2
+E,all,10,E6_Berbamine,1,2,3,2
+E,all,10,Ethanol,2,1,1,3
+E,all,10,Formamide,1,2,3,2
+E,all,10,Galactose,2,1,2,3
+E,all,10,Hydrogen_Peroxide,1,2,3,2
+E,all,10,Hydroquinone,1,1,3,3
+E,all,10,Hydroxyurea,2,1,2,3
+E,all,10,Indoleacetic_Acid,2,2,1,2
+E,all,10,Lactate,2,1,1,3
+E,all,10,Lactose,2,1,1,3
+E,all,10,Lithium_Chloride,2,1,1,3
+E,all,10,Magnesium_Chloride,2,1,1,3
+E,all,10,Magnesium_Sulfate,1,2,3,2
+E,all,10,Maltose,2,1,2,3
+E,all,10,Mannose,2,1,1,3
+E,all,10,Menadione,1,2,3,1
+E,all,10,Neomycin,1,2,3,1
+E,all,10,Paraquat,2,2,2,2
+E,all,10,Raffinose,2,1,1,3
+E,all,10,SDS,2,1,2,3
+E,all,10,Sorbitol,2,1,1,3
+E,all,10,Trehalose,2,1,1,3
+E,all,10,Tunicamycin,2,1,2,3
+E,all,10,Xylose,2,1,1,3
+E,all,10,YNB,2,1,2,3
+E,all,10,YNB.ph3,2,1,1,3
+E,all,10,YNB.ph8,2,1,1,3
+E,all,10,YPD,2,1,2,3
+E,all,10,YPD.15C,2,1,2,3
+E,all,10,YPD.37C,1,2,3,1
+E,all,10,YPD.4C,2,1,2,3
+E,all,10,Zeocin,1,2,3,2
+E,all,10,x4.Hydroxybenzaldehyde,2,1,2,3
+E,all,10,x4NQO,1,1,3,3
+E,all,10,x5.Fluorocytosine,2,1,1,3
+E,all,10,x5.Fluorouracil,2,1,1,3
+E,all,10,x6.Azauracil,2,1,1,3
+E,all,2,Cadmium_Chloride,2,2,2,2
+E,all,2,Caffeine,1,1,3,3
+E,all,2,Calcium_Chloride,2,2,2,2
+E,all,2,Cisplatin,2,2,2,2
+E,all,2,Cobalt_Chloride,2,2,1,1
+E,all,2,Congo_red,1,1,3,3
+E,all,2,Copper,2,2,1,1
+E,all,2,Cycloheximide,2,2,2,2
+E,all,2,Diamide,2,2,2,2
+E,all,2,E6_Berbamine,1,1,3,3
+E,all,2,Ethanol,2,2,1,1
+E,all,2,Formamide,1,1,3,3
+E,all,2,Galactose,2,2,2,2
+E,all,2,Hydrogen_Peroxide,1,1,3,3
+E,all,2,Hydroquinone,1,1,3,3
+E,all,2,Hydroxyurea,2,2,2,2
+E,all,2,Indoleacetic_Acid,2,2,1,1
+E,all,2,Lactate,2,2,1,1
+E,all,2,Lactose,2,2,1,1
+E,all,2,Lithium_Chloride,2,2,1,1
+E,all,2,Magnesium_Chloride,2,2,1,1
+E,all,2,Magnesium_Sulfate,1,1,3,3
+E,all,2,Maltose,2,2,2,2
+E,all,2,Mannose,2,2,1,1
+E,all,2,Menadione,1,1,3,3
+E,all,2,Neomycin,1,1,3,3
+E,all,2,Paraquat,2,2,2,2
+E,all,2,Raffinose,2,2,1,1
+E,all,2,SDS,2,2,2,2
+E,all,2,Sorbitol,2,2,1,1
+E,all,2,Trehalose,2,2,1,1
+E,all,2,Tunicamycin,2,2,2,2
+E,all,2,Xylose,2,2,1,1
+E,all,2,YNB,2,2,2,2
+E,all,2,YNB.ph3,2,2,1,1
+E,all,2,YNB.ph8,2,2,1,1
+E,all,2,YPD,2,2,2,2
+E,all,2,YPD.15C,2,2,2,2
+E,all,2,YPD.37C,1,1,3,3
+E,all,2,YPD.4C,2,2,2,2
+E,all,2,Zeocin,1,1,3,3
+E,all,2,x4.Hydroxybenzaldehyde,2,2,2,2
+E,all,2,x4NQO,1,1,3,3
+E,all,2,x5.Fluorocytosine,2,2,1,1
+E,all,2,x5.Fluorouracil,2,2,1,1
+E,all,2,x6.Azauracil,2,2,1,1
+E,all,3,Cadmium_Chloride,2,2,2,1
+E,all,3,Caffeine,1,2,3,1
+E,all,3,Calcium_Chloride,2,2,2,2
+E,all,3,Cisplatin,2,2,2,1
+E,all,3,Cobalt_Chloride,2,2,1,2
+E,all,3,Congo_red,1,1,3,3
+E,all,3,Copper,2,2,1,2
+E,all,3,Cycloheximide,2,2,2,2
+E,all,3,Diamide,2,1,2,3
+E,all,3,E6_Berbamine,1,1,3,3
+E,all,3,Ethanol,2,2,1,2
+E,all,3,Formamide,1,1,3,3
+E,all,3,Galactose,2,2,2,2
+E,all,3,Hydrogen_Peroxide,1,1,3,3
+E,all,3,Hydroquinone,1,1,3,3
+E,all,3,Hydroxyurea,2,1,2,3
+E,all,3,Indoleacetic_Acid,2,1,1,3
+E,all,3,Lactate,2,2,1,2
+E,all,3,Lactose,2,2,1,2
+E,all,3,Lithium_Chloride,2,2,1,2
+E,all,3,Magnesium_Chloride,2,2,1,2
+E,all,3,Magnesium_Sulfate,1,1,3,3
+E,all,3,Maltose,2,2,2,2
+E,all,3,Mannose,2,2,1,2
+E,all,3,Menadione,1,2,3,1
+E,all,3,Neomycin,1,2,3,1
+E,all,3,Paraquat,2,1,2,3
+E,all,3,Raffinose,2,2,1,2
+E,all,3,SDS,2,2,2,2
+E,all,3,Sorbitol,2,2,1,2
+E,all,3,Trehalose,2,2,1,2
+E,all,3,Tunicamycin,2,1,2,3
+E,all,3,Xylose,2,2,1,2
+E,all,3,YNB,2,2,2,2
+E,all,3,YNB.ph3,2,2,1,2
+E,all,3,YNB.ph8,2,2,1,2
+E,all,3,YPD,2,2,2,2
+E,all,3,YPD.15C,2,2,2,2
+E,all,3,YPD.37C,1,2,3,1
+E,all,3,YPD.4C,2,2,2,2
+E,all,3,Zeocin,1,1,3,3
+E,all,3,x4.Hydroxybenzaldehyde,2,2,2,2
+E,all,3,x4NQO,1,1,3,3
+E,all,3,x5.Fluorocytosine,2,2,1,2
+E,all,3,x5.Fluorouracil,2,2,1,2
+E,all,3,x6.Azauracil,2,2,1,2
+E,all,5,Cadmium_Chloride,2,2,2,1
+E,all,5,Caffeine,1,2,3,1
+E,all,5,Calcium_Chloride,2,1,2,2
+E,all,5,Cisplatin,2,1,2,2
+E,all,5,Cobalt_Chloride,2,1,1,2
+E,all,5,Congo_red,1,2,3,3
+E,all,5,Copper,2,1,1,2
+E,all,5,Cycloheximide,2,1,2,2
+E,all,5,Diamide,2,2,2,3
+E,all,5,E6_Berbamine,1,2,3,3
+E,all,5,Ethanol,2,1,1,2
+E,all,5,Formamide,1,2,3,3
+E,all,5,Galactose,2,1,2,2
+E,all,5,Hydrogen_Peroxide,1,2,3,3
+E,all,5,Hydroquinone,1,2,3,3
+E,all,5,Hydroxyurea,2,1,2,2
+E,all,5,Indoleacetic_Acid,2,2,1,3
+E,all,5,Lactate,2,1,1,2
+E,all,5,Lactose,2,1,1,2
+E,all,5,Lithium_Chloride,2,1,1,2
+E,all,5,Magnesium_Chloride,2,1,1,2
+E,all,5,Magnesium_Sulfate,1,2,3,3
+E,all,5,Maltose,2,1,2,2
+E,all,5,Mannose,2,1,1,2
+E,all,5,Menadione,1,2,3,1
+E,all,5,Neomycin,1,2,3,1
+E,all,5,Paraquat,2,2,2,3
+E,all,5,Raffinose,2,1,1,2
+E,all,5,SDS,2,1,2,2
+E,all,5,Sorbitol,2,1,1,2
+E,all,5,Trehalose,2,1,1,2
+E,all,5,Tunicamycin,2,2,2,3
+E,all,5,Xylose,2,1,1,2
+E,all,5,YNB,2,1,2,2
+E,all,5,YNB.ph3,2,1,1,2
+E,all,5,YNB.ph8,2,1,1,2
+E,all,5,YPD,2,1,2,2
+E,all,5,YPD.15C,2,2,2,3
+E,all,5,YPD.37C,1,2,3,1
+E,all,5,YPD.4C,2,2,2,3
+E,all,5,Zeocin,1,2,3,3
+E,all,5,x4.Hydroxybenzaldehyde,2,2,2,1
+E,all,5,x4NQO,1,2,3,3
+E,all,5,x5.Fluorocytosine,2,1,1,2
+E,all,5,x5.Fluorouracil,2,1,1,2
+E,all,5,x6.Azauracil,2,1,1,2
+E,all,full,Cadmium_Chloride,2,2,2,3
+E,all,full,Caffeine,1,2,3,3
+E,all,full,Calcium_Chloride,2,1,2,1
+E,all,full,Cisplatin,2,2,2,3
+E,all,full,Cobalt_Chloride,2,1,1,1
+E,all,full,Congo_red,1,2,3,2
+E,all,full,Copper,2,1,1,1
+E,all,full,Cycloheximide,2,2,2,2
+E,all,full,Diamide,2,2,2,2
+E,all,full,E6_Berbamine,1,2,3,2
+E,all,full,Ethanol,2,1,1,1
+E,all,full,Formamide,1,2,3,2
+E,all,full,Galactose,2,1,2,1
+E,all,full,Hydrogen_Peroxide,1,2,3,2
+E,all,full,Hydroquinone,1,2,3,2
+E,all,full,Hydroxyurea,2,2,2,2
+E,all,full,Indoleacetic_Acid,2,2,1,2
+E,all,full,Lactate,2,1,1,1
+E,all,full,Lactose,2,1,1,1
+E,all,full,Lithium_Chloride,2,1,1,1
+E,all,full,Magnesium_Chloride,2,1,1,1
+E,all,full,Magnesium_Sulfate,1,2,3,2
+E,all,full,Maltose,2,1,2,1
+E,all,full,Mannose,2,1,1,1
+E,all,full,Menadione,1,2,3,3
+E,all,full,Neomycin,1,2,3,3
+E,all,full,Paraquat,2,2,2,2
+E,all,full,Raffinose,2,1,1,1
+E,all,full,SDS,2,1,2,1
+E,all,full,Sorbitol,2,1,1,1
+E,all,full,Trehalose,2,1,1,1
+E,all,full,Tunicamycin,2,2,2,2
+E,all,full,Xylose,2,1,1,1
+E,all,full,YNB,2,1,2,1
+E,all,full,YNB.ph3,2,1,1,1
+E,all,full,YNB.ph8,2,1,1,1
+E,all,full,YPD,2,1,2,1
+E,all,full,YPD.15C,2,1,2,1
+E,all,full,YPD.37C,1,2,3,3
+E,all,full,YPD.4C,2,1,2,1
+E,all,full,Zeocin,1,2,3,2
+E,all,full,x4.Hydroxybenzaldehyde,2,1,2,1
+E,all,full,x4NQO,1,2,3,2
+E,all,full,x5.Fluorocytosine,2,1,1,1
+E,all,full,x5.Fluorouracil,2,1,1,1
+E,all,full,x6.Azauracil,2,1,1,1
